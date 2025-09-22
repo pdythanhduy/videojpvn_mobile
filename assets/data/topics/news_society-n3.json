@@ -1,0 +1,40 @@
+{
+  "id": "news_society-n3",
+  "name": "Tin tức & Xã hội",
+  "level": "N3",
+  "icon": "📰",
+  "words": [
+    {"surface": "事件", "romaji": "jiken", "vi": "Sự kiện, vụ việc", "pos": "noun", "audio": ""},
+    {"surface": "事故", "romaji": "jiko", "vi": "Tai nạn", "pos": "noun", "audio": ""},
+    {"surface": "犯罪", "romaji": "hanzai", "vi": "Tội phạm", "pos": "noun", "audio": ""},
+    {"surface": "政治", "romaji": "seiji", "vi": "Chính trị", "pos": "noun", "audio": ""},
+    {"surface": "経済", "romaji": "keizai", "vi": "Kinh tế", "pos": "noun", "audio": ""},
+    {"surface": "社会問題", "romaji": "shakai mondai", "vi": "Vấn đề xã hội", "pos": "noun", "audio": ""},
+    {"surface": "人口減少", "romaji": "jinkou genshou", "vi": "Giảm dân số", "pos": "noun", "audio": ""},
+    {"surface": "高齢化", "romaji": "koureika", "vi": "Già hóa dân số", "pos": "noun", "audio": ""},
+    {"surface": "報道", "romaji": "houdou", "vi": "Báo cáo, đưa tin", "pos": "noun/verb", "audio": ""},
+    {"surface": "選挙", "romaji": "senkyo", "vi": "Bầu cử", "pos": "noun", "audio": ""},
+    {"surface": "世論", "romaji": "yoron", "vi": "Dư luận", "pos": "noun", "audio": ""},
+    {"surface": "景気", "romaji": "keiki", "vi": "Tình hình kinh tế", "pos": "noun", "audio": ""},
+    {"surface": "不景気", "romaji": "fukeiki", "vi": "Kinh tế suy thoái", "pos": "noun", "audio": ""},
+    {"surface": "対策", "romaji": "taisaku", "vi": "Biện pháp đối phó", "pos": "noun", "audio": ""},
+    {"surface": "影響", "romaji": "eikyou", "vi": "Ảnh hưởng", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "大きな事件がありました。", "romaji": "ookina jiken ga arimashita.", "vi": "Đã xảy ra một sự kiện lớn.", "audio": ""},
+    {"jp": "事故で多くの人がけがをしました。", "romaji": "jiko de ooku no hito ga kega o shimashita.", "vi": "Nhiều người bị thương do tai nạn.", "audio": ""},
+    {"jp": "犯罪を防ぐことが大切です。", "romaji": "hanzai o fusegu koto ga taisetsu desu.", "vi": "Việc ngăn ngừa tội phạm là rất quan trọng.", "audio": ""},
+    {"jp": "政治について勉強しています。", "romaji": "seiji ni tsuite benkyou shiteimasu.", "vi": "Tôi đang học về chính trị.", "audio": ""},
+    {"jp": "経済が回復しています。", "romaji": "keizai ga kaifuku shiteimasu.", "vi": "Kinh tế đang phục hồi.", "audio": ""},
+    {"jp": "社会問題を解決する必要があります。", "romaji": "shakai mondai o kaiketsu suru hitsuyou ga arimasu.", "vi": "Cần phải giải quyết các vấn đề xã hội.", "audio": ""},
+    {"jp": "日本は人口減少が進んでいます。", "romaji": "nihon wa jinkou genshou ga susundeimasu.", "vi": "Dân số Nhật Bản đang giảm.", "audio": ""},
+    {"jp": "高齢化が深刻な問題です。", "romaji": "koureika ga shinkoku na mondai desu.", "vi": "Già hóa dân số là một vấn đề nghiêm trọng.", "audio": ""},
+    {"jp": "ニュースで報道されました。", "romaji": "nyuusu de houdou saremashita.", "vi": "Tin tức đã được đưa trên báo.", "audio": ""},
+    {"jp": "選挙が来月行われます。", "romaji": "senkyo ga raigetsu okonawaremasu.", "vi": "Cuộc bầu cử sẽ được tổ chức vào tháng sau.", "audio": ""},
+    {"jp": "世論は政府に反対しています。", "romaji": "yoron wa seifu ni hantai shiteimasu.", "vi": "Dư luận đang phản đối chính phủ.", "audio": ""},
+    {"jp": "景気がよくなってきました。", "romaji": "keiki ga yoku natte kimashita.", "vi": "Tình hình kinh tế đã trở nên tốt hơn.", "audio": ""},
+    {"jp": "不景気で会社が倒産しました。", "romaji": "fukeiki de kaisha ga tousan shimashita.", "vi": "Do suy thoái kinh tế, công ty đã phá sản.", "audio": ""},
+    {"jp": "新しい対策が発表されました。", "romaji": "atarashii taisaku ga happyou saremashita.", "vi": "Biện pháp mới đã được công bố.", "audio": ""},
+    {"jp": "台風が経済に影響を与えました。", "romaji": "taifuu ga keizai ni eikyou o ataemashita.", "vi": "Cơn bão đã ảnh hưởng đến nền kinh tế.", "audio": ""}
+  ]
+}

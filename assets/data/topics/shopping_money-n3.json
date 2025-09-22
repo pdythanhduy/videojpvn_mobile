@@ -1,0 +1,40 @@
+{
+  "id": "shopping_money-n3",
+  "name": "Mua sắm & Tiền bạc",
+  "level": "N3",
+  "icon": "💰",
+  "words": [
+    {"surface": "買い物", "romaji": "kaimono", "vi": "Mua sắm", "pos": "noun/verb", "audio": ""},
+    {"surface": "値段", "romaji": "nedan", "vi": "Giá cả", "pos": "noun", "audio": ""},
+    {"surface": "割引", "romaji": "waribiki", "vi": "Giảm giá", "pos": "noun/verb", "audio": ""},
+    {"surface": "無料", "romaji": "muryou", "vi": "Miễn phí", "pos": "noun/adj", "audio": ""},
+    {"surface": "有料", "romaji": "yuuryou", "vi": "Mất phí", "pos": "noun/adj", "audio": ""},
+    {"surface": "税金", "romaji": "zeikin", "vi": "Thuế", "pos": "noun", "audio": ""},
+    {"surface": "レシート", "romaji": "reshiito", "vi": "Hóa đơn", "pos": "noun", "audio": ""},
+    {"surface": "領収書", "romaji": "ryoushuusho", "vi": "Biên lai", "pos": "noun", "audio": ""},
+    {"surface": "現金", "romaji": "genkin", "vi": "Tiền mặt", "pos": "noun", "audio": ""},
+    {"surface": "クレジットカード", "romaji": "kurejitto kaado", "vi": "Thẻ tín dụng", "pos": "noun", "audio": ""},
+    {"surface": "両替", "romaji": "ryougae", "vi": "Đổi tiền", "pos": "noun/verb", "audio": ""},
+    {"surface": "振込", "romaji": "furikomi", "vi": "Chuyển khoản", "pos": "noun/verb", "audio": ""},
+    {"surface": "預金", "romaji": "yokin", "vi": "Tiền gửi tiết kiệm", "pos": "noun/verb", "audio": ""},
+    {"surface": "支払い", "romaji": "shiharai", "vi": "Thanh toán", "pos": "noun/verb", "audio": ""},
+    {"surface": "財布", "romaji": "saifu", "vi": "Ví tiền", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "デパートで買い物をしました。", "romaji": "depaato de kaimono o shimashita.", "vi": "Tôi đã đi mua sắm ở trung tâm thương mại.", "audio": ""},
+    {"jp": "このカバンの値段はいくらですか。", "romaji": "kono kaban no nedan wa ikura desu ka.", "vi": "Cái túi này giá bao nhiêu?", "audio": ""},
+    {"jp": "セールで靴が割引されました。", "romaji": "seeru de kutsu ga waribiki saremashita.", "vi": "Đôi giày được giảm giá trong đợt sale.", "audio": ""},
+    {"jp": "このサービスは無料です。", "romaji": "kono saabisu wa muryou desu.", "vi": "Dịch vụ này miễn phí.", "audio": ""},
+    {"jp": "駐車場は有料です。", "romaji": "chuushajou wa yuuryou desu.", "vi": "Bãi đỗ xe mất phí.", "audio": ""},
+    {"jp": "税金を払わなければなりません。", "romaji": "zeikin o harawanakereba narimasen.", "vi": "Phải nộp thuế.", "audio": ""},
+    {"jp": "レシートをください。", "romaji": "reshiito o kudasai.", "vi": "Xin cho tôi hóa đơn.", "audio": ""},
+    {"jp": "領収書を発行してください。", "romaji": "ryoushuusho o hakkou shite kudasai.", "vi": "Hãy xuất biên lai cho tôi.", "audio": ""},
+    {"jp": "現金で払います。", "romaji": "genkin de haraimasu.", "vi": "Tôi sẽ trả bằng tiền mặt.", "audio": ""},
+    {"jp": "クレジットカードで支払えますか。", "romaji": "kurejitto kaado de shiharaemasu ka.", "vi": "Có thể thanh toán bằng thẻ tín dụng không?", "audio": ""},
+    {"jp": "空港で両替しました。", "romaji": "kuukou de ryougae shimashita.", "vi": "Tôi đã đổi tiền ở sân bay.", "audio": ""},
+    {"jp": "家賃を振込しました。", "romaji": "yachin o furikomi shimashita.", "vi": "Tôi đã chuyển khoản tiền nhà.", "audio": ""},
+    {"jp": "銀行に預金しています。", "romaji": "ginkou ni yokin shiteimasu.", "vi": "Tôi gửi tiền tiết kiệm ở ngân hàng.", "audio": ""},
+    {"jp": "支払いは明日までです。", "romaji": "shiharai wa ashita made desu.", "vi": "Thanh toán hạn đến ngày mai.", "audio": ""},
+    {"jp": "財布を忘れてしまいました。", "romaji": "saifu o wasurete shimaimashita.", "vi": "Tôi quên mang ví tiền.", "audio": ""}
+  ]
+}

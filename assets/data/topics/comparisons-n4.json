@@ -1,0 +1,29 @@
+{
+  "id": "comparisons-n4-extended",
+  "name": "So sánh (Mở rộng)",
+  "level": "N4",
+  "icon": "⚖️",
+  "words": [
+    {"surface": "より", "romaji": "yori", "vi": "Hơn (dùng trong so sánh)", "pos": "particle", "audio": ""},
+    {"surface": "〜ほうが", "romaji": "〜hou ga", "vi": "Phía ... thì hơn", "pos": "expression", "audio": ""},
+    {"surface": "一番", "romaji": "ichiban", "vi": "Nhất (so sánh nhất)", "pos": "adverb", "audio": ""},
+    {"surface": "ほど", "romaji": "hodo", "vi": "Không bằng (dùng trong câu phủ định)", "pos": "particle", "audio": ""},
+    {"surface": "同じぐらい", "romaji": "onaji gurai", "vi": "Khoảng bằng nhau, tương đương", "pos": "expression", "audio": ""},
+    {"surface": "どちら", "romaji": "dochira", "vi": "Cái nào, phía nào (so sánh 2 đối tượng)", "pos": "pronoun", "audio": ""},
+    {"surface": "〜の中で", "romaji": "~no naka de", "vi": "Trong số..., trong phạm vi...", "pos": "expression", "audio": ""},
+    {"surface": "ずっと", "romaji": "zutto", "vi": "Hơn hẳn, nhiều (nhấn mạnh)", "pos": "adverb", "audio": ""},
+    {"surface": "比べる", "romaji": "kuraberu", "vi": "So sánh", "pos": "verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "今日は昨日より暖かいです。", "romaji": "kyou wa kinou yori atatakai desu.", "vi": "Hôm nay ấm hơn hôm qua.", "audio": ""},
+    {"jp": "コーヒーよりお茶のほうが好きです。", "romaji": "koohii yori ocha no hou ga suki desu.", "vi": "Tôi thích trà hơn là cà phê.", "audio": ""},
+    {"jp": "肉と魚と、どちらが食べたいですか。", "romaji": "niku to sakana to, dochira ga tabetai desu ka.", "vi": "Giữa thịt và cá, bạn muốn ăn món nào hơn?", "audio": ""},
+    {"jp": "歩くより、自転車のほうが速くて便利です。", "romaji": "aruku yori, jitensha no hou ga hayakute benri desu.", "vi": "So với đi bộ, đi xe đạp vừa nhanh vừa tiện lợi hơn.", "audio": ""},
+    {"jp": "世界で一番高い山はエベレストです。", "romaji": "sekai de ichiban takai yama wa eberesuto desu.", "vi": "Ngọn núi cao nhất thế giới là Everest.", "audio": ""},
+    {"jp": "このクラスの中で、誰が一番日本語が上手ですか。", "romaji": "kono kurasu no naka de, dare ga ichiban nihongo ga jouzu desu ka.", "vi": "Trong lớp này, ai là người giỏi tiếng Nhật nhất?", "audio": ""},
+    {"jp": "東京の冬は、私の国ほど寒くありません。", "romaji": "toukyou no fuyu wa, watashi no kuni hodo samuku arimasen.", "vi": "Mùa đông ở Tokyo không lạnh bằng đất nước của tôi.", "audio": ""},
+    {"jp": "弟は私と同じぐらいの身長です。", "romaji": "otouto wa watashi to onaji gurai no shinchou desu.", "vi": "Em trai tôi có chiều cao khoảng bằng tôi.", "audio": ""},
+    {"jp": "新品のほうが中古よりずっといいです。", "romaji": "shinpin no hou ga chuuko yori zutto ii desu.", "vi": "Đồ mới thì tốt hơn đồ cũ nhiều.", "audio": ""},
+    {"jp": "去年と比べて、今年の売り上げは上がりました。", "romaji": "kyonen to kurabete, kotoshi no uriage wa agarimashita.", "vi": "So với năm ngoái thì doanh thu năm nay đã tăng lên.", "audio": ""}
+  ]
+}

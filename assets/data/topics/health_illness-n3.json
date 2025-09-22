@@ -1,0 +1,40 @@
+{
+  "id": "health_illness-n3",
+  "name": "Sức khỏe & Bệnh tật",
+  "level": "N3",
+  "icon": "🏥",
+  "words": [
+    {"surface": "体調", "romaji": "taichou", "vi": "Tình trạng cơ thể", "pos": "noun", "audio": ""},
+    {"surface": "病気", "romaji": "byouki", "vi": "Bệnh", "pos": "noun", "audio": ""},
+    {"surface": "症状", "romaji": "shoujou", "vi": "Triệu chứng", "pos": "noun", "audio": ""},
+    {"surface": "診察", "romaji": "shinsatsu", "vi": "Khám bệnh", "pos": "noun/verb", "audio": ""},
+    {"surface": "治療", "romaji": "chiryou", "vi": "Điều trị", "pos": "noun/verb", "audio": ""},
+    {"surface": "入院", "romaji": "nyuuin", "vi": "Nhập viện", "pos": "noun/verb", "audio": ""},
+    {"surface": "退院", "romaji": "taiin", "vi": "Xuất viện", "pos": "noun/verb", "audio": ""},
+    {"surface": "薬", "romaji": "kusuri", "vi": "Thuốc", "pos": "noun", "audio": ""},
+    {"surface": "手術", "romaji": "shujutsu", "vi": "Phẫu thuật", "pos": "noun", "audio": ""},
+    {"surface": "検査", "romaji": "kensa", "vi": "Kiểm tra sức khỏe", "pos": "noun/verb", "audio": ""},
+    {"surface": "予防", "romaji": "yobou", "vi": "Phòng ngừa", "pos": "noun/verb", "audio": ""},
+    {"surface": "健康診断", "romaji": "kenkou shindan", "vi": "Khám sức khỏe định kỳ", "pos": "noun", "audio": ""},
+    {"surface": "体力", "romaji": "tairyoku", "vi": "Thể lực", "pos": "noun", "audio": ""},
+    {"surface": "疲労", "romaji": "hirou", "vi": "Mệt mỏi, kiệt sức", "pos": "noun", "audio": ""},
+    {"surface": "回復", "romaji": "kaifuku", "vi": "Hồi phục", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "体調が悪いです。", "romaji": "taichou ga warui desu.", "vi": "Tình trạng cơ thể tôi không tốt.", "audio": ""},
+    {"jp": "病気で学校を休みました。", "romaji": "byouki de gakkou o yasumimashita.", "vi": "Tôi nghỉ học vì bị bệnh.", "audio": ""},
+    {"jp": "症状を医者に伝えました。", "romaji": "shoujou o isha ni tsutaemashita.", "vi": "Tôi đã nói cho bác sĩ biết triệu chứng.", "audio": ""},
+    {"jp": "医者に診察してもらいました。", "romaji": "isha ni shinsatsu shite moraimashita.", "vi": "Tôi đã được bác sĩ khám bệnh.", "audio": ""},
+    {"jp": "治療を続けています。", "romaji": "chiryou o tsudzuketeimasu.", "vi": "Tôi đang tiếp tục điều trị.", "audio": ""},
+    {"jp": "昨日から入院しています。", "romaji": "kinou kara nyuuin shiteimasu.", "vi": "Tôi nhập viện từ hôm qua.", "audio": ""},
+    {"jp": "明日退院する予定です。", "romaji": "ashita taiin suru yotei desu.", "vi": "Ngày mai tôi dự định xuất viện.", "audio": ""},
+    {"jp": "薬を飲んでください。", "romaji": "kusuri o nonde kudasai.", "vi": "Hãy uống thuốc.", "audio": ""},
+    {"jp": "手術は成功しました。", "romaji": "shujutsu wa seikou shimashita.", "vi": "Ca phẫu thuật đã thành công.", "audio": ""},
+    {"jp": "血液検査を受けました。", "romaji": "ketsueki kensa o ukemashita.", "vi": "Tôi đã làm xét nghiệm máu.", "audio": ""},
+    {"jp": "風邪を予防するためにマスクをします。", "romaji": "kaze o yobou suru tame ni masuku o shimasu.", "vi": "Đeo khẩu trang để phòng ngừa cảm lạnh.", "audio": ""},
+    {"jp": "会社で健康診断を受けました。", "romaji": "kaisha de kenkou shindan o ukemashita.", "vi": "Tôi đã khám sức khỏe định kỳ ở công ty.", "audio": ""},
+    {"jp": "毎日運動して体力をつけています。", "romaji": "mainichi undou shite tairyoku o tsuketeimasu.", "vi": "Tôi tập thể dục hàng ngày để tăng thể lực.", "audio": ""},
+    {"jp": "疲労がたまっています。", "romaji": "hirou ga tamatteimasu.", "vi": "Tôi đang bị dồn mệt mỏi.", "audio": ""},
+    {"jp": "けがが回復しました。", "romaji": "kega ga kaifuku shimashita.", "vi": "Vết thương đã hồi phục.", "audio": ""}
+  ]
+}

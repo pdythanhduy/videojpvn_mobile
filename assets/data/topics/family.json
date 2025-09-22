@@ -1,0 +1,42 @@
+{
+  "id": "family",
+  "name": "Gia đình",
+  "level": "N5",
+  "icon": "👨‍👩‍👧‍👦",
+  "words": [
+    {"surface": "家族", "romaji": "kazoku", "vi": "Gia đình", "pos": "noun", "audio": ""},
+    {"surface": "両親", "romaji": "ryoushin", "vi": "Bố mẹ", "pos": "noun", "audio": ""},
+    {"surface": "父", "romaji": "chichi", "vi": "Bố (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "母", "romaji": "haha", "vi": "Mẹ (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "お父さん", "romaji": "otousan", "vi": "Bố (của người khác)", "pos": "noun", "audio": ""},
+    {"surface": "お母さん", "romaji": "okaasan", "vi": "Mẹ (của người khác)", "pos": "noun", "audio": ""},
+    {"surface": "兄弟", "romaji": "kyoudai", "vi": "Anh chị em", "pos": "noun", "audio": ""},
+    {"surface": "兄", "romaji": "ani", "vi": "Anh trai (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "姉", "romaji": "ane", "vi": "Chị gái (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "弟", "romaji": "otouto", "vi": "Em trai (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "妹", "romaji": "imouto", "vi": "Em gái (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "お兄さん", "romaji": "oniisan", "vi": "Anh trai (của người khác)", "pos": "noun", "audio": ""},
+    {"surface": "お姉さん", "romaji": "oneesan", "vi": "Chị gái (của người khác)", "pos": "noun", "audio": ""},
+    {"surface": "夫", "romaji": "otto", "vi": "Chồng (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "妻", "romaji": "tsuma", "vi": "Vợ (của mình)", "pos": "noun", "audio": ""},
+    {"surface": "子供", "romaji": "kodomo", "vi": "Con cái", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "私の家族は四人です。", "romaji": "watashi no kazoku wa yonin desu.", "vi": "Gia đình tôi có 4 người.", "audio": ""},
+    {"jp": "私の両親はベトナムに住んでいます。", "romaji": "watashi no ryoushin wa betonamu ni sunde imasu.", "vi": "Bố mẹ tôi sống ở Việt Nam.", "audio": ""},
+    {"jp": "父は会社員です。", "romaji": "chichi wa kaishain desu.", "vi": "Bố tôi là nhân viên công ty.", "audio": ""},
+    {"jp": "母は料理が上手です。", "romaji": "haha wa ryouri ga jouzu desu.", "vi": "Mẹ tôi nấu ăn rất giỏi.", "audio": ""},
+    {"jp": "山田さんのお父さんは医者です。", "romaji": "yamada san no otousan wa isha desu.", "vi": "Bố của anh Yamada là bác sĩ.", "audio": ""},
+    {"jp": "田中さんのお母さんは先生です。", "romaji": "tanaka san no okaasan wa sensei desu.", "vi": "Mẹ của anh Tanaka là giáo viên.", "audio": ""},
+    {"jp": "兄弟がいますか。", "romaji": "kyoudai ga imasu ka.", "vi": "Bạn có anh chị em không?", "audio": ""},
+    {"jp": "はい、兄が一人います。", "romaji": "hai, ani ga hitori imasu.", "vi": "Vâng, tôi có một người anh trai.", "audio": ""},
+    {"jp": "私の姉は大学生です。", "romaji": "watashi no ane wa daigakusei desu.", "vi": "Chị gái tôi là sinh viên đại học.", "audio": ""},
+    {"jp": "弟は十歳です。", "romaji": "otouto wa jussai desu.", "vi": "Em trai tôi 10 tuổi.", "audio": ""},
+    {"jp": "私には妹が一人います。", "romaji": "watashi niwa imouto ga hitori imasu.", "vi": "Tôi có một người em gái.", "audio": ""},
+    {"jp": "お兄さんは背が高いですか。", "romaji": "oniisan wa se ga takai desu ka.", "vi": "Anh trai của bạn có cao không?", "audio": ""},
+    {"jp": "お姉さんの名前は何ですか。", "romaji": "oneesan no namae wa nan desu ka.", "vi": "Chị gái của bạn tên là gì?", "audio": ""},
+    {"jp": "私の夫は日本人です。", "romaji": "watashi no otto wa nihonjin desu.", "vi": "Chồng tôi là người Nhật.", "audio": ""},
+    {"jp": "これは私の妻の写真です。", "romaji": "kore wa watashi no tsuma no shashin desu.", "vi": "Đây là ảnh của vợ tôi.", "audio": ""},
+    {"jp": "子供が二人います。", "romaji": "kodomo ga futari imasu.", "vi": "Tôi có hai đứa con.", "audio": ""}
+  ]
+}

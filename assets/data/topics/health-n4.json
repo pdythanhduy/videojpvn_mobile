@@ -1,0 +1,30 @@
+{
+  "id": "health-n4",
+  "name": "Sức khỏe",
+  "level": "N4",
+  "icon": "💪",
+  "words": [
+    {"surface": "健康", "romaji": "kenkou", "vi": "Sức khỏe", "pos": "noun", "audio": ""},
+    {"surface": "熱", "romaji": "netsu", "vi": "Sốt", "pos": "noun", "audio": ""},
+    {"surface": "風邪", "romaji": "kaze", "vi": "Cảm lạnh", "pos": "noun", "audio": ""},
+    {"surface": "頭痛", "romaji": "zutsuu", "vi": "Đau đầu", "pos": "noun", "audio": ""},
+    {"surface": "疲れる", "romaji": "tsukareru", "vi": "Mệt mỏi", "pos": "verb", "audio": ""},
+    {"surface": "運動", "romaji": "undou", "vi": "Vận động, tập thể dục", "pos": "noun", "audio": ""},
+    {"surface": "栄養", "romaji": "eiyou", "vi": "Dinh dưỡng", "pos": "noun", "audio": ""},
+    {"surface": "睡眠", "romaji": "suimin", "vi": "Ngủ, giấc ngủ", "pos": "noun", "audio": ""},
+    {"surface": "検査", "romaji": "kensa", "vi": "Kiểm tra sức khỏe", "pos": "noun", "audio": ""},
+    {"surface": "治る", "romaji": "naoru", "vi": "Khỏi bệnh, hồi phục", "pos": "verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "健康に気をつけています。", "romaji": "kenkou ni ki o tsukete imasu.", "vi": "Tôi chú ý đến sức khỏe.", "audio": ""},
+    {"jp": "熱があります。", "romaji": "netsu ga arimasu.", "vi": "Tôi bị sốt.", "audio": ""},
+    {"jp": "風邪をひきました。", "romaji": "kaze o hikimashita.", "vi": "Tôi bị cảm lạnh.", "audio": ""},
+    {"jp": "頭痛がひどいです。", "romaji": "zutsuu ga hidoi desu.", "vi": "Tôi bị đau đầu dữ dội.", "audio": ""},
+    {"jp": "昨日はとても疲れました。", "romaji": "kinou wa totemo tsukaremashita.", "vi": "Hôm qua tôi rất mệt.", "audio": ""},
+    {"jp": "毎日運動しています。", "romaji": "mainichi undou shiteimasu.", "vi": "Tôi tập thể dục mỗi ngày.", "audio": ""},
+    {"jp": "栄養のある食べ物を食べましょう。", "romaji": "eiyou no aru tabemono o tabemashou.", "vi": "Hãy ăn thức ăn có dinh dưỡng.", "audio": ""},
+    {"jp": "十分な睡眠をとってください。", "romaji": "juubun na suimin o totte kudasai.", "vi": "Hãy ngủ đủ giấc.", "audio": ""},
+    {"jp": "病院で検査を受けました。", "romaji": "byouin de kensa o ukemashita.", "vi": "Tôi đã kiểm tra sức khỏe ở bệnh viện.", "audio": ""},
+    {"jp": "病気が治りました。", "romaji": "byouki ga naorimashita.", "vi": "Tôi đã khỏi bệnh.", "audio": ""}
+  ]
+}

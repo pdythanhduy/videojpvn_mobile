@@ -1,0 +1,40 @@
+{
+  "id": "post_office-n4",
+  "name": "Bưu điện",
+  "level": "N4",
+  "icon": "📮",
+  "words": [
+    {"surface": "郵便局", "romaji": "yuubinkyoku", "vi": "Bưu điện", "pos": "noun", "audio": ""},
+    {"surface": "手紙", "romaji": "tegami", "vi": "Thư", "pos": "noun", "audio": ""},
+    {"surface": "はがき", "romaji": "hagaki", "vi": "Bưu thiếp", "pos": "noun", "audio": ""},
+    {"surface": "封筒", "romaji": "fuutou", "vi": "Phong bì", "pos": "noun", "audio": ""},
+    {"surface": "切手", "romaji": "kitte", "vi": "Tem thư", "pos": "noun", "audio": ""},
+    {"surface": "小包", "romaji": "kozutsumi", "vi": "Bưu kiện nhỏ", "pos": "noun", "audio": ""},
+    {"surface": "荷物", "romaji": "nimotsu", "vi": "Hành lý, bưu phẩm", "pos": "noun", "audio": ""},
+    {"surface": "住所", "romaji": "juusho", "vi": "Địa chỉ", "pos": "noun", "audio": ""},
+    {"surface": "宛先", "romaji": "atesaki", "vi": "Người nhận", "pos": "noun", "audio": ""},
+    {"surface": "差出人", "romaji": "sashidashinin", "vi": "Người gửi", "pos": "noun", "audio": ""},
+    {"surface": "速達", "romaji": "sokutatsu", "vi": "Chuyển phát nhanh", "pos": "noun", "audio": ""},
+    {"surface": "航空便", "romaji": "koukuubin", "vi": "Gửi bằng đường hàng không", "pos": "noun", "audio": ""},
+    {"surface": "料金", "romaji": "ryoukin", "vi": "Cước phí", "pos": "noun", "audio": ""},
+    {"surface": "配達", "romaji": "haitatsu", "vi": "Phát, giao hàng", "pos": "noun/verb", "audio": ""},
+    {"surface": "郵便番号", "romaji": "yuubin bangou", "vi": "Mã bưu điện", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "郵便局は駅の近くにあります。", "romaji": "yuubinkyoku wa eki no chikaku ni arimasu.", "vi": "Bưu điện nằm gần ga.", "audio": ""},
+    {"jp": "友達に手紙を書きました。", "romaji": "tomodachi ni tegami o kakimashita.", "vi": "Tôi đã viết thư cho bạn.", "audio": ""},
+    {"jp": "日本からはがきを送りました。", "romaji": "nihon kara hagaki o okurimashita.", "vi": "Tôi đã gửi bưu thiếp từ Nhật.", "audio": ""},
+    {"jp": "封筒に住所を書いてください。", "romaji": "fuutou ni juusho o kaite kudasai.", "vi": "Hãy viết địa chỉ vào phong bì.", "audio": ""},
+    {"jp": "切手を5枚買いました。", "romaji": "kitte o gomai kaimashita.", "vi": "Tôi đã mua 5 con tem.", "audio": ""},
+    {"jp": "小包を送りたいです。", "romaji": "kozutsumi o okuritai desu.", "vi": "Tôi muốn gửi bưu kiện nhỏ.", "audio": ""},
+    {"jp": "荷物を郵便局に持って行きました。", "romaji": "nimotsu o yuubinkyoku ni motte ikimashita.", "vi": "Tôi đã mang bưu phẩm đến bưu điện.", "audio": ""},
+    {"jp": "住所を正しく書いてください。", "romaji": "juusho o tadashiku kaite kudasai.", "vi": "Hãy viết đúng địa chỉ.", "audio": ""},
+    {"jp": "宛先はどこですか。", "romaji": "atesaki wa doko desu ka.", "vi": "Người nhận là ở đâu?", "audio": ""},
+    {"jp": "差出人の名前を書いてください。", "romaji": "sashidashinin no namae o kaite kudasai.", "vi": "Hãy ghi tên người gửi.", "audio": ""},
+    {"jp": "速達で送りました。", "romaji": "sokutatsu de okurimashita.", "vi": "Tôi đã gửi bằng chuyển phát nhanh.", "audio": ""},
+    {"jp": "航空便でベトナムへ送りました。", "romaji": "koukuubin de betonamu e okurimashita.", "vi": "Tôi đã gửi bằng đường hàng không về Việt Nam.", "audio": ""},
+    {"jp": "料金はいくらですか。", "romaji": "ryoukin wa ikura desu ka.", "vi": "Cước phí là bao nhiêu?", "audio": ""},
+    {"jp": "明日、荷物が配達されます。", "romaji": "ashita, nimotsu ga haitatsu saremasu.", "vi": "Ngày mai bưu phẩm sẽ được giao.", "audio": ""},
+    {"jp": "郵便番号を教えてください。", "romaji": "yuubin bangou o oshiete kudasai.", "vi": "Xin cho tôi biết mã bưu điện.", "audio": ""}
+  ]
+}

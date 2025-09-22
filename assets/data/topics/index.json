@@ -1,0 +1,226 @@
+{
+  "topics": [
+    {
+      "id": "greetings-n5",
+      "name": "Chào hỏi N5",
+      "level": "N5",
+      "icon": "🙋"
+    },
+    {
+      "id": "weather",
+      "name": "Thời tiết",
+      "level": "N5",
+      "icon": "⛅"
+    },
+    {
+      "id": "numbers_time",
+      "name": "Số đếm & Thời gian",
+      "level": "N5",
+      "icon": "⏰"
+    },
+    {
+      "id": "family",
+      "name": "Gia đình",
+      "level": "N5",
+      "icon": "👨‍👩‍👧‍👦"
+    },
+    {
+      "id": "food_drink",
+      "name": "Đồ ăn & Thức uống",
+      "level": "N5",
+      "icon": "🍔"
+    },
+    {
+      "id": "shopping",
+      "name": "Mua sắm",
+      "level": "N5",
+      "icon": "🛍️"
+    },
+    {
+      "id": "places",
+      "name": "Di chuyển & Địa điểm",
+      "level": "N5",
+      "icon": "🚆"
+    },
+    {
+      "id": "body_parts",
+      "name": "Các bộ phận cơ thể",
+      "level": "N5",
+      "icon": "💪"
+    },
+    {
+      "id": "classroom",
+      "name": "Trong lớp học",
+      "level": "N5",
+      "icon": "🏫"
+    },
+    {
+      "id": "adjectives",
+      "name": "Tính từ",
+      "level": "N5",
+      "icon": "🎨"
+    },
+    {
+      "id": "hobbies",
+      "name": "Sở thích & Hoạt động",
+      "level": "N5",
+      "icon": "⚽"
+    },
+    {
+      "id": "positions",
+      "name": "Phương hướng & Vị trí",
+      "level": "N5",
+      "icon": "🧭"
+    },
+    {
+      "id": "ability-n4",
+      "name": "Khả năng & Năng lực",
+      "level": "N4",
+      "icon": "🤸"
+    },
+    {
+      "id": "giving_receiving-n4",
+      "name": "Cho & Nhận",
+      "level": "N4",
+      "icon": "🎁"
+    },
+    {
+      "id": "opinions-n4",
+      "name": "Bày tỏ Ý kiến",
+      "level": "N4",
+      "icon": "🤔"
+    },
+    {
+      "id": "comparisons-n4",
+      "name": "So sánh",
+      "level": "N4",
+      "icon": "⚖️"
+    },
+    {
+      "id": "hospital-n4",
+      "name": "Tại Bệnh viện",
+      "level": "N4",
+      "icon": "🏥"
+    },
+    {
+      "id": "plans-n4",
+      "name": "Lên kế hoạch",
+      "level": "N4",
+      "icon": "🗓️"
+    },
+    {
+      "id": "conditionals-n4",
+      "name": "Câu điều kiện",
+      "level": "N4",
+      "icon": "🔀"
+    },
+    {
+      "id": "descriptions-n4",
+      "name": "Miêu tả Chi tiết",
+      "level": "N4",
+      "icon": "✍️"
+    },
+    {
+      "id": "post_office-n4",
+      "name": "Bưu điện & Gửi đồ",
+      "level": "N4",
+      "icon": "🏤"
+    },
+    {
+      "id": "part_time_job-n4",
+      "name": "Làm việc Bán thời gian",
+      "level": "N4",
+      "icon": "💼"
+    },
+    {
+      "id": "work_company-n3",
+      "name": "Công việc & Công ty",
+      "level": "N3",
+      "icon": "🏢"
+    },
+    {
+      "id": "school_education-n3",
+      "name": "Trường học & Giáo dục",
+      "level": "N3",
+      "icon": "🏫"
+    },
+    {
+      "id": "travel_tourism-n3",
+      "name": "Du lịch & Tham quan",
+      "level": "N3",
+      "icon": "🌏"
+    },
+    {
+      "id": "health_illness-n3",
+      "name": "Sức khỏe & Bệnh tật",
+      "level": "N3",
+      "icon": "🏥"
+    },
+    {
+      "id": "shopping_money-n3",
+      "name": "Mua sắm & Tiền bạc",
+      "level": "N3",
+      "icon": "💰"
+    },
+    {
+      "id": "cooking_food-n3",
+      "name": "Nấu ăn & Thức ăn",
+      "level": "N3",
+      "icon": "🍲"
+    },
+    {
+      "id": "transportation-n3",
+      "name": "Giao thông & Phương tiện",
+      "level": "N3",
+      "icon": "🚆"
+    },
+    {
+      "id": "housing_life-n3",
+      "name": "Nhà ở & Đời sống",
+      "level": "N3",
+      "icon": "🏠"
+    },
+    {
+      "id": "weather_nature-n3",
+      "name": "Thời tiết & Tự nhiên",
+      "level": "N3",
+      "icon": "⛅"
+    },
+    {
+      "id": "relationships-n3",
+      "name": "Quan hệ Con người",
+      "level": "N3",
+      "icon": "🤝"
+    },
+    {
+      "id": "opinions_discussions-n3",
+      "name": "Ý kiến & Tranh luận",
+      "level": "N3",
+      "icon": "💭"
+    },
+    {
+      "id": "news_society-n3",
+      "name": "Tin tức & Xã hội",
+      "level": "N3",
+      "icon": "📰"
+    },
+    {
+      "id": "culture_tradition-n3",
+      "name": "Văn hóa & Truyền thống",
+      "level": "N3",
+      "icon": "🎎"
+    },
+    {
+      "id": "technology_media-n3",
+      "name": "Công nghệ & Truyền thông",
+      "level": "N3",
+      "icon": "📱"
+    },
+    {
+      "id": "dreams_future-n3",
+      "name": "Ước mơ & Tương lai",
+      "level": "N3",
+      "icon": "🌟"
+    }
+  ]
+}

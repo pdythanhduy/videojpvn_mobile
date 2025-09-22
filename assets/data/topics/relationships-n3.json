@@ -1,0 +1,40 @@
+{
+  "id": "relationships-n3",
+  "name": "Quan hệ Con người",
+  "level": "N3",
+  "icon": "🤝",
+  "words": [
+    {"surface": "友人", "romaji": "yuujin", "vi": "Bạn bè", "pos": "noun", "audio": ""},
+    {"surface": "親友", "romaji": "shinyuu", "vi": "Bạn thân", "pos": "noun", "audio": ""},
+    {"surface": "同僚", "romaji": "douryou", "vi": "Đồng nghiệp", "pos": "noun", "audio": ""},
+    {"surface": "先輩", "romaji": "senpai", "vi": "Tiền bối, đàn anh/chị", "pos": "noun", "audio": ""},
+    {"surface": "後輩", "romaji": "kouhai", "vi": "Hậu bối, đàn em", "pos": "noun", "audio": ""},
+    {"surface": "上司", "romaji": "joushi", "vi": "Cấp trên", "pos": "noun", "audio": ""},
+    {"surface": "部下", "romaji": "buka", "vi": "Cấp dưới", "pos": "noun", "audio": ""},
+    {"surface": "仲間", "romaji": "nakama", "vi": "Bạn bè, đồng đội", "pos": "noun", "audio": ""},
+    {"surface": "恋人", "romaji": "koibito", "vi": "Người yêu", "pos": "noun", "audio": ""},
+    {"surface": "夫婦", "romaji": "fuufu", "vi": "Vợ chồng", "pos": "noun", "audio": ""},
+    {"surface": "家族", "romaji": "kazoku", "vi": "Gia đình", "pos": "noun", "audio": ""},
+    {"surface": "親戚", "romaji": "shinseki", "vi": "Họ hàng", "pos": "noun", "audio": ""},
+    {"surface": "人間関係", "romaji": "ningen kankei", "vi": "Quan hệ con người", "pos": "noun", "audio": ""},
+    {"surface": "信頼", "romaji": "shinrai", "vi": "Tin tưởng", "pos": "noun/verb", "audio": ""},
+    {"surface": "誤解", "romaji": "gokai", "vi": "Hiểu lầm", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "友人と映画を見ました。", "romaji": "yuujin to eiga o mimashita.", "vi": "Tôi đã xem phim với bạn bè.", "audio": ""},
+    {"jp": "彼は私の親友です。", "romaji": "kare wa watashi no shinyuu desu.", "vi": "Anh ấy là bạn thân của tôi.", "audio": ""},
+    {"jp": "同僚と一緒に仕事をしました。", "romaji": "douryou to issho ni shigoto o shimashita.", "vi": "Tôi đã làm việc cùng đồng nghiệp.", "audio": ""},
+    {"jp": "先輩に相談しました。", "romaji": "senpai ni soudan shimashita.", "vi": "Tôi đã xin lời khuyên từ tiền bối.", "audio": ""},
+    {"jp": "後輩に日本語を教えました。", "romaji": "kouhai ni nihongo o oshiemashita.", "vi": "Tôi đã dạy tiếng Nhật cho hậu bối.", "audio": ""},
+    {"jp": "上司に報告しました。", "romaji": "joushi ni houkoku shimashita.", "vi": "Tôi đã báo cáo cho cấp trên.", "audio": ""},
+    {"jp": "部下を育てることは大切です。", "romaji": "buka o sodateru koto wa taisetsu desu.", "vi": "Việc đào tạo cấp dưới là quan trọng.", "audio": ""},
+    {"jp": "仲間と旅行しました。", "romaji": "nakama to ryokou shimashita.", "vi": "Tôi đã đi du lịch với bạn bè/đồng đội.", "audio": ""},
+    {"jp": "恋人とデートしました。", "romaji": "koibito to deeto shimashita.", "vi": "Tôi đã hẹn hò với người yêu.", "audio": ""},
+    {"jp": "夫婦で協力して家事をします。", "romaji": "fuufu de kyouryoku shite kaji o shimasu.", "vi": "Vợ chồng cùng nhau làm việc nhà.", "audio": ""},
+    {"jp": "家族と一緒に住んでいます。", "romaji": "kazoku to issho ni sundeimasu.", "vi": "Tôi đang sống cùng gia đình.", "audio": ""},
+    {"jp": "親戚が集まりました。", "romaji": "shinseki ga atsumarimashita.", "vi": "Họ hàng đã tụ tập lại.", "audio": ""},
+    {"jp": "人間関係で悩んでいます。", "romaji": "ningen kankei de nayandeimasu.", "vi": "Tôi đang phiền não vì các mối quan hệ.", "audio": ""},
+    {"jp": "友達を信頼しています。", "romaji": "tomodachi o shinrai shiteimasu.", "vi": "Tôi tin tưởng bạn bè.", "audio": ""},
+    {"jp": "小さなことで誤解しました。", "romaji": "chiisana koto de gokai shimashita.", "vi": "Tôi đã hiểu lầm vì chuyện nhỏ.", "audio": ""}
+  ]
+}

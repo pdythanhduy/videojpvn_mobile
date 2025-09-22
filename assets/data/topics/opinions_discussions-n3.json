@@ -1,0 +1,40 @@
+{
+  "id": "opinions_discussions-n3",
+  "name": "Ý kiến & Tranh luận",
+  "level": "N3",
+  "icon": "💭",
+  "words": [
+    {"surface": "主張", "romaji": "shuchou", "vi": "Khẳng định, chủ trương", "pos": "noun/verb", "audio": ""},
+    {"surface": "議論", "romaji": "giron", "vi": "Thảo luận, tranh luận (logic)", "pos": "noun/verb", "audio": ""},
+    {"surface": "討論", "romaji": "touron", "vi": "Tranh luận, đối thoại", "pos": "noun/verb", "audio": ""},
+    {"surface": "説得", "romaji": "settoku", "vi": "Thuyết phục", "pos": "noun/verb", "audio": ""},
+    {"surface": "批判", "romaji": "hihan", "vi": "Phê phán, chỉ trích", "pos": "noun/verb", "audio": ""},
+    {"surface": "弁論", "romaji": "benron", "vi": "Biện luận, diễn thuyết", "pos": "noun", "audio": ""},
+    {"surface": "論点", "romaji": "ronten", "vi": "Luận điểm, điểm tranh luận", "pos": "noun", "audio": ""},
+    {"surface": "根拠", "romaji": "konkyo", "vi": "Căn cứ, cơ sở", "pos": "noun", "audio": ""},
+    {"surface": "証拠", "romaji": "shouko", "vi": "Bằng chứng", "pos": "noun", "audio": ""},
+    {"surface": "反論", "romaji": "hanron", "vi": "Phản bác, phản biện", "pos": "noun/verb", "audio": ""},
+    {"surface": "合意", "romaji": "goui", "vi": "Đồng thuận, thống nhất", "pos": "noun/verb", "audio": ""},
+    {"surface": "矛盾", "romaji": "mujun", "vi": "Mâu thuẫn", "pos": "noun", "audio": ""},
+    {"surface": "妥協", "romaji": "dakyou", "vi": "Thỏa hiệp", "pos": "noun/verb", "audio": ""},
+    {"surface": "結論", "romaji": "ketsuron", "vi": "Kết luận", "pos": "noun", "audio": ""},
+    {"surface": "意識", "romaji": "ishiki", "vi": "Ý thức, nhận thức (trừu tượng)", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "自分の主張をはっきり述べました。", "romaji": "jibun no shuchou o hakkiri nobemashita.", "vi": "Tôi đã trình bày rõ ràng chủ trương của mình.", "audio": ""},
+    {"jp": "新しい制度について議論しました。", "romaji": "atarashii seido ni tsuite giron shimashita.", "vi": "Chúng tôi đã tranh luận về hệ thống mới.", "audio": ""},
+    {"jp": "授業で討論を行いました。", "romaji": "jugyou de touron o okonaimashita.", "vi": "Chúng tôi đã tổ chức tranh luận trong lớp.", "audio": ""},
+    {"jp": "友達を説得して参加させました。", "romaji": "tomodachi o settoku shite sanka sasemashita.", "vi": "Tôi đã thuyết phục bạn tham gia.", "audio": ""},
+    {"jp": "彼の意見を批判しました。", "romaji": "kare no iken o hihan shimashita.", "vi": "Tôi đã chỉ trích ý kiến của anh ấy.", "audio": ""},
+    {"jp": "大会で弁論をしました。", "romaji": "taikai de benron o shimashita.", "vi": "Tôi đã biện luận trong hội nghị.", "audio": ""},
+    {"jp": "論点を整理してください。", "romaji": "ronten o seiri shite kudasai.", "vi": "Hãy sắp xếp lại các luận điểm.", "audio": ""},
+    {"jp": "その発言には根拠がありません。", "romaji": "sono hatsugen ni wa konkyo ga arimasen.", "vi": "Phát ngôn đó không có căn cứ.", "audio": ""},
+    {"jp": "証拠を提出してください。", "romaji": "shouko o teishutsu shite kudasai.", "vi": "Hãy đưa ra bằng chứng.", "audio": ""},
+    {"jp": "彼の意見に反論しました。", "romaji": "kare no iken ni hanron shimashita.", "vi": "Tôi đã phản bác ý kiến của anh ấy.", "audio": ""},
+    {"jp": "双方が合意に達しました。", "romaji": "souhou ga goui ni tasshimashita.", "vi": "Hai bên đã đạt được đồng thuận.", "audio": ""},
+    {"jp": "彼の話には矛盾があります。", "romaji": "kare no hanashi ni wa mujun ga arimasu.", "vi": "Trong câu chuyện của anh ta có mâu thuẫn.", "audio": ""},
+    {"jp": "妥協して解決しました。", "romaji": "dakyou shite kaiketsu shimashita.", "vi": "Chúng tôi đã giải quyết bằng cách thỏa hiệp.", "audio": ""},
+    {"jp": "最終的な結論を出しました。", "romaji": "saishuuteki na ketsuron o dashimashita.", "vi": "Chúng tôi đã đưa ra kết luận cuối cùng.", "audio": ""},
+    {"jp": "環境問題への意識が高まっています。", "romaji": "kankyou mondai e no ishiki ga takamatteimasu.", "vi": "Ý thức về vấn đề môi trường đang gia tăng.", "audio": ""}
+  ]
+}

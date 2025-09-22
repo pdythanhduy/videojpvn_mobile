@@ -1,0 +1,40 @@
+{
+  "id": "places",
+  "name": "Di chuyển & Địa điểm",
+  "level": "N5",
+  "icon": "🚆",
+  "words": [
+    {"surface": "駅", "romaji": "eki", "vi": "Nhà ga", "pos": "noun", "audio": ""},
+    {"surface": "学校", "romaji": "gakkou", "vi": "Trường học", "pos": "noun", "audio": ""},
+    {"surface": "病院", "romaji": "byouin", "vi": "Bệnh viện", "pos": "noun", "audio": ""},
+    {"surface": "銀行", "romaji": "ginkou", "vi": "Ngân hàng", "pos": "noun", "audio": ""},
+    {"surface": "郵便局", "romaji": "yuubinkyoku", "vi": "Bưu điện", "pos": "noun", "audio": ""},
+    {"surface": "図書館", "romaji": "toshokan", "vi": "Thư viện", "pos": "noun", "audio": ""},
+    {"surface": "公園", "romaji": "kouen", "vi": "Công viên", "pos": "noun", "audio": ""},
+    {"surface": "家", "romaji": "ie / uchi", "vi": "Nhà", "pos": "noun", "audio": ""},
+    {"surface": "電車", "romaji": "densha", "vi": "Tàu điện", "pos": "noun", "audio": ""},
+    {"surface": "バス", "romaji": "basu", "vi": "Xe buýt", "pos": "noun", "audio": ""},
+    {"surface": "タクシー", "romaji": "takushii", "vi": "Taxi", "pos": "noun", "audio": ""},
+    {"surface": "飛行機", "romaji": "hikouki", "vi": "Máy bay", "pos": "noun", "audio": ""},
+    {"surface": "行く", "romaji": "iku", "vi": "Đi", "pos": "verb", "audio": ""},
+    {"surface": "来る", "romaji": "kuru", "vi": "Đến", "pos": "verb", "audio": ""},
+    {"surface": "帰る", "romaji": "kaeru", "vi": "Trở về", "pos": "verb", "audio": ""},
+    {"surface": "乗る", "romaji": "noru", "vi": "Lên xe", "pos": "verb", "audio": ""},
+    {"surface": "降りる", "romaji": "oriru", "vi": "Xuống xe", "pos": "verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "駅の前に銀行があります。", "romaji": "eki no mae ni ginkou ga arimasu.", "vi": "Có một ngân hàng ở trước nhà ga.", "audio": ""},
+    {"jp": "毎日、電車で学校へ行きます。", "romaji": "mainichi, densha de gakkou e ikimasu.", "vi": "Mỗi ngày, tôi đến trường bằng tàu điện.", "audio": ""},
+    {"jp": "昨日、病院へ行きました。", "romaji": "kinou, byouin e ikimashita.", "vi": "Hôm qua tôi đã đến bệnh viện.", "audio": ""},
+    {"jp": "郵便局はどこですか。", "romaji": "yuubinkyoku wa doko desu ka.", "vi": "Bưu điện ở đâu vậy?", "audio": ""},
+    {"jp": "図書館で本を借ります。", "romaji": "toshokan de hon o karimasu.", "vi": "Tôi mượn sách ở thư viện.", "audio": ""},
+    {"jp": "週末、公園を散歩します。", "romaji": "shuumatsu, kouen o sanpo shimasu.", "vi": "Cuối tuần tôi đi dạo ở công viên.", "audio": ""},
+    {"jp": "明日、友達が私の家に来ます。", "romaji": "ashita, tomodachi ga watashi no uchi ni kimasu.", "vi": "Ngày mai, bạn tôi sẽ đến nhà tôi.", "audio": ""},
+    {"jp": "ここから病院までバスで行きます。", "romaji": "koko kara byouin made basu de ikimasu.", "vi": "Từ đây đến bệnh viện tôi đi bằng xe buýt.", "audio": ""},
+    {"jp": "タクシーを呼びましょうか。", "romaji": "takushii o yobimashou ka.", "vi": "Để tôi gọi taxi nhé?", "audio": ""},
+    {"jp": "来年、飛行機で日本へ行きます。", "romaji": "rainen, hikouki de nihon e ikimasu.", "vi": "Năm sau tôi sẽ đi Nhật bằng máy bay.", "audio": ""},
+    {"jp": "七時に家に帰ります。", "romaji": "shichiji ni uchi e kaerimasu.", "vi": "Tôi trở về nhà lúc 7 giờ.", "audio": ""},
+    {"jp": "電車に乗ります。", "romaji": "densha ni norimasu.", "vi": "Tôi lên tàu điện.", "audio": ""},
+    {"jp": "次の駅で降ります。", "romaji": "tsugi no eki de orimasu.", "vi": "Tôi sẽ xuống ở ga tiếp theo.", "audio": ""}
+  ]
+}

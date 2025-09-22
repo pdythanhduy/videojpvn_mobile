@@ -1,0 +1,25 @@
+{
+  "id": "work-n4",
+  "name": "Công việc N4",
+  "level": "N4",
+  "icon": "💼",
+  "words": [
+    {"surface": "仕事", "romaji": "shigoto", "vi": "Công việc", "pos": "noun", "audio": ""},
+    {"surface": "会社", "romaji": "kaisha", "vi": "Công ty", "pos": "noun", "audio": ""},
+    {"surface": "会議", "romaji": "kaigi", "vi": "Cuộc họp", "pos": "noun", "audio": ""},
+    {"surface": "資料", "romaji": "shiryou", "vi": "Tài liệu", "pos": "noun", "audio": ""},
+    {"surface": "報告", "romaji": "houkoku", "vi": "Báo cáo", "pos": "noun", "audio": ""},
+    {"surface": "残業", "romaji": "zangyou", "vi": "Làm thêm giờ", "pos": "noun", "audio": ""},
+    {"surface": "休暇", "romaji": "kyuuka", "vi": "Kỳ nghỉ", "pos": "noun", "audio": ""},
+    {"surface": "給料", "romaji": "kyuuryou", "vi": "Lương", "pos": "noun", "audio": ""},
+    {"surface": "上司", "romaji": "joushi", "vi": "Cấp trên", "pos": "noun", "audio": ""},
+    {"surface": "同僚", "romaji": "douryou", "vi": "Đồng nghiệp", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "今日は会議があります。", "romaji": "kyou wa kaigi ga arimasu.", "vi": "Hôm nay có cuộc họp.", "audio": ""},
+    {"jp": "資料を準備しました。", "romaji": "shiryou o junbi shimashita.", "vi": "Tôi đã chuẩn bị tài liệu.", "audio": ""},
+    {"jp": "毎日残業しています。", "romaji": "mainichi zangyou shite imasu.", "vi": "Tôi làm thêm giờ mỗi ngày.", "audio": ""},
+    {"jp": "来週、休暇を取ります。", "romaji": "raishuu, kyuuka o torimasu.", "vi": "Tuần tới tôi sẽ nghỉ phép.", "audio": ""},
+    {"jp": "上司と相談しました。", "romaji": "joushi to soudan shimashita.", "vi": "Tôi đã thảo luận với cấp trên.", "audio": ""}
+  ]
+}

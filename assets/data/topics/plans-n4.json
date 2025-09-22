@@ -1,0 +1,40 @@
+{
+  "id": "plans-n4",
+  "name": "Kế hoạch",
+  "level": "N4",
+  "icon": "📅",
+  "words": [
+    {"surface": "予定", "romaji": "yotei", "vi": "Kế hoạch, dự định", "pos": "noun", "audio": ""},
+    {"surface": "計画", "romaji": "keikaku", "vi": "Kế hoạch (chi tiết, chính thức)", "pos": "noun", "audio": ""},
+    {"surface": "準備", "romaji": "junbi", "vi": "Chuẩn bị", "pos": "noun/verb", "audio": ""},
+    {"surface": "約束", "romaji": "yakusoku", "vi": "Lời hứa, hẹn", "pos": "noun/verb", "audio": ""},
+    {"surface": "予定表", "romaji": "yoteihyou", "vi": "Thời khóa biểu, bảng kế hoạch", "pos": "noun", "audio": ""},
+    {"surface": "予約", "romaji": "yoyaku", "vi": "Đặt trước, đặt chỗ", "pos": "noun/verb", "audio": ""},
+    {"surface": "会議", "romaji": "kaigi", "vi": "Cuộc họp", "pos": "noun", "audio": ""},
+    {"surface": "イベント", "romaji": "ibento", "vi": "Sự kiện", "pos": "noun", "audio": ""},
+    {"surface": "出張", "romaji": "shucchou", "vi": "Công tác", "pos": "noun/verb", "audio": ""},
+    {"surface": "旅行", "romaji": "ryokou", "vi": "Du lịch", "pos": "noun/verb", "audio": ""},
+    {"surface": "集合", "romaji": "shuugou", "vi": "Tập hợp, tập trung", "pos": "noun/verb", "audio": ""},
+    {"surface": "変更", "romaji": "henkou", "vi": "Thay đổi", "pos": "noun/verb", "audio": ""},
+    {"surface": "キャンセル", "romaji": "kyanseru", "vi": "Hủy", "pos": "noun/verb", "audio": ""},
+    {"surface": "参加", "romaji": "sanka", "vi": "Tham gia", "pos": "noun/verb", "audio": ""},
+    {"surface": "相談", "romaji": "soudan", "vi": "Bàn bạc, trao đổi", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "明日の予定を確認しましょう。", "romaji": "ashita no yotei o kakunin shimashou.", "vi": "Hãy xác nhận kế hoạch ngày mai.", "audio": ""},
+    {"jp": "計画を立てています。", "romaji": "keikaku o tateteimasu.", "vi": "Tôi đang lập kế hoạch.", "audio": ""},
+    {"jp": "旅行の準備をしています。", "romaji": "ryokou no junbi o shiteimasu.", "vi": "Tôi đang chuẩn bị cho chuyến du lịch.", "audio": ""},
+    {"jp": "友達と約束があります。", "romaji": "tomodachi to yakusoku ga arimasu.", "vi": "Tôi có hẹn với bạn bè.", "audio": ""},
+    {"jp": "予定表を見てください。", "romaji": "yoteihyou o mite kudasai.", "vi": "Hãy xem bảng kế hoạch.", "audio": ""},
+    {"jp": "レストランを予約しました。", "romaji": "resutoran o yoyaku shimashita.", "vi": "Tôi đã đặt chỗ nhà hàng.", "audio": ""},
+    {"jp": "明日は会議があります。", "romaji": "ashita wa kaigi ga arimasu.", "vi": "Ngày mai có cuộc họp.", "audio": ""},
+    {"jp": "週末にイベントがあります。", "romaji": "shuumatsu ni ibento ga arimasu.", "vi": "Cuối tuần có sự kiện.", "audio": ""},
+    {"jp": "大阪へ出張します。", "romaji": "oosaka e shucchou shimasu.", "vi": "Tôi đi công tác Osaka.", "audio": ""},
+    {"jp": "夏に旅行する予定です。", "romaji": "natsu ni ryokou suru yotei desu.", "vi": "Tôi có kế hoạch đi du lịch vào mùa hè.", "audio": ""},
+    {"jp": "駅に9時に集合しましょう。", "romaji": "eki ni kuji ni shuugou shimashou.", "vi": "Hãy tập trung ở ga lúc 9 giờ.", "audio": ""},
+    {"jp": "予定を変更しました。", "romaji": "yotei o henkou shimashita.", "vi": "Tôi đã thay đổi kế hoạch.", "audio": ""},
+    {"jp": "会議がキャンセルされました。", "romaji": "kaigi ga kyanseru saremashita.", "vi": "Cuộc họp đã bị hủy.", "audio": ""},
+    {"jp": "イベントに参加します。", "romaji": "ibento ni sanka shimasu.", "vi": "Tôi sẽ tham gia sự kiện.", "audio": ""},
+    {"jp": "友達と相談して決めます。", "romaji": "tomodachi to soudan shite kimemasu.", "vi": "Tôi sẽ bàn bạc với bạn rồi quyết định.", "audio": ""}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "shopping",
+  "name": "Mua sắm",
+  "level": "N5",
+  "icon": "🛍️",
+  "words": [
+    {"surface": "買い物", "romaji": "kaimono", "vi": "Mua sắm", "pos": "noun", "audio": ""},
+    {"surface": "店", "romaji": "mise", "vi": "Cửa hàng", "pos": "noun", "audio": ""},
+    {"surface": "デパート", "romaji": "depaato", "vi": "Trung tâm thương mại", "pos": "noun", "audio": ""},
+    {"surface": "スーパー", "romaji": "suupaa", "vi": "Siêu thị", "pos": "noun", "audio": ""},
+    {"surface": "お金", "romaji": "okane", "vi": "Tiền", "pos": "noun", "audio": ""},
+    {"surface": "円", "romaji": "en", "vi": "Yên (tiền tệ)", "pos": "noun", "audio": ""},
+    {"surface": "高い", "romaji": "takai", "vi": "Đắt", "pos": "adj", "audio": ""},
+    {"surface": "安い", "romaji": "yasui", "vi": "Rẻ", "pos": "adj", "audio": ""},
+    {"surface": "買う", "romaji": "kau", "vi": "Mua", "pos": "verb", "audio": ""},
+    {"surface": "売る", "romaji": "uru", "vi": "Bán", "pos": "verb", "audio": ""},
+    {"surface": "いくら", "romaji": "ikura", "vi": "Bao nhiêu tiền", "pos": "adverb", "audio": ""},
+    {"surface": "レジ", "romaji": "reji", "vi": "Quầy thu ngân", "pos": "noun", "audio": ""},
+    {"surface": "全部で", "romaji": "zenbu de", "vi": "Tổng cộng", "pos": "adverb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "デパートへ買い物に行きました。", "romaji": "depaato e kaimono ni ikimashita.", "vi": "Tôi đã đi mua sắm ở trung tâm thương mại.", "audio": ""},
+    {"jp": "あの店はとても安いです。", "romaji": "ano mise wa totemo yasui desu.", "vi": "Cửa hàng kia rất rẻ.", "audio": ""},
+    {"jp": "スーパーで野菜を買いました。", "romaji": "suupaa de yasai o kaimashita.", "vi": "Tôi đã mua rau ở siêu thị.", "audio": ""},
+    {"jp": "お金がありませんから、買えません。", "romaji": "okane ga arimasen kara, kaemasen.", "vi": "Vì không có tiền nên tôi không thể mua được.", "audio": ""},
+    {"jp": "このシャツは三千円です。", "romaji": "kono shatsu wa sanzen en desu.", "vi": "Cái áo sơ mi này giá 3000 yên.", "audio": ""},
+    {"jp": "この時計は高いですね。", "romaji": "kono tokei wa takai desu ne.", "vi": "Cái đồng hồ này đắt nhỉ.", "audio": ""},
+    {"jp": "新しい靴を買いたいです。", "romaji": "atarashii kutsu o kaitai desu.", "vi": "Tôi muốn mua một đôi giày mới.", "audio": ""},
+    {"jp": "古い本を売りました。", "romaji": "furui hon o urimashita.", "vi": "Tôi đã bán quyển sách cũ.", "audio": ""},
+    {"jp": "これはいくらですか。", "romaji": "kore wa ikura desu ka.", "vi": "Cái này bao nhiêu tiền?", "audio": ""},
+    {"jp": "レジはどこですか。", "romaji": "reji wa doko desu ka.", "vi": "Quầy thu ngân ở đâu vậy?", "audio": ""},
+    {"jp": "全部で五千円です。", "romaji": "zenbu de gosen en desu.", "vi": "Tổng cộng là 5000 yên.", "audio": ""}
+  ]
+}

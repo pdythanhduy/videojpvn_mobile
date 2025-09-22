@@ -1,0 +1,34 @@
+{
+  "id": "opinions-n4",
+  "name": "Ý kiến",
+  "level": "N4",
+  "icon": "💭",
+  "words": [
+    {"surface": "意見", "romaji": "iken", "vi": "Ý kiến", "pos": "noun", "audio": ""},
+    {"surface": "賛成", "romaji": "sansei", "vi": "Tán thành, đồng ý", "pos": "noun/verb", "audio": ""},
+    {"surface": "反対", "romaji": "hantai", "vi": "Phản đối", "pos": "noun/verb", "audio": ""},
+    {"surface": "相談", "romaji": "soudan", "vi": "Thảo luận, trao đổi", "pos": "noun/verb", "audio": ""},
+    {"surface": "説明", "romaji": "setsumei", "vi": "Giải thích", "pos": "noun/verb", "audio": ""},
+    {"surface": "理解", "romaji": "rikai", "vi": "Hiểu", "pos": "noun/verb", "audio": ""},
+    {"surface": "納得", "romaji": "nattoku", "vi": "Chấp nhận, đồng tình", "pos": "noun/verb", "audio": ""},
+    {"surface": "希望", "romaji": "kibou", "vi": "Hy vọng, nguyện vọng", "pos": "noun", "audio": ""},
+    {"surface": "不満", "romaji": "fuman", "vi": "Bất mãn, không hài lòng", "pos": "noun", "audio": ""},
+    {"surface": "提案", "romaji": "teian", "vi": "Đề xuất, đề nghị", "pos": "noun/verb", "audio": ""},
+    {"surface": "と思う", "romaji": "to omou", "vi": "Tôi nghĩ rằng…", "pos": "expression", "audio": ""},
+    {"surface": "について", "romaji": "ni tsuite", "vi": "Về việc…, liên quan đến…", "pos": "particle/expression", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "あなたの意見を聞かせてください。", "romaji": "anata no iken o kikasete kudasai.", "vi": "Hãy cho tôi biết ý kiến của bạn.", "audio": ""},
+    {"jp": "私はこの考えに賛成です。", "romaji": "watashi wa kono kangae ni sansei desu.", "vi": "Tôi đồng ý với ý kiến này.", "audio": ""},
+    {"jp": "その計画に反対する人もいます。", "romaji": "sono keikaku ni hantai suru hito mo imasu.", "vi": "Cũng có người phản đối kế hoạch đó.", "audio": ""},
+    {"jp": "友達に相談しました。", "romaji": "tomodachi ni soudan shimashita.", "vi": "Tôi đã thảo luận với bạn bè.", "audio": ""},
+    {"jp": "先生が分かりやすく説明しました。", "romaji": "sensei ga wakari yasuku setsumei shimashita.", "vi": "Thầy giáo đã giải thích dễ hiểu.", "audio": ""},
+    {"jp": "彼の気持ちを理解しました。", "romaji": "kare no kimochi o rikai shimashita.", "vi": "Tôi đã hiểu cảm xúc của anh ấy.", "audio": ""},
+    {"jp": "彼女の説明に納得しました。", "romaji": "kanojo no setsumei ni nattoku shimashita.", "vi": "Tôi đã đồng tình với lời giải thích của cô ấy.", "audio": ""},
+    {"jp": "新しい仕事を希望しています。", "romaji": "atarashii shigoto o kibou shiteimasu.", "vi": "Tôi hy vọng có một công việc mới.", "audio": ""},
+    {"jp": "サービスに不満を感じました。", "romaji": "saabisu ni fuman o kanjimashita.", "vi": "Tôi cảm thấy không hài lòng về dịch vụ.", "audio": ""},
+    {"jp": "新しい方法を提案しました。", "romaji": "atarashii houhou o teian shimashita.", "vi": "Tôi đã đề xuất một phương pháp mới.", "audio": ""},
+    {"jp": "私はそう思います。", "romaji": "watashi wa sou omoi masu.", "vi": "Tôi nghĩ như vậy.", "audio": ""},
+    {"jp": "この問題について話しましょう。", "romaji": "kono mondai ni tsuite hanashimashou.", "vi": "Hãy nói về vấn đề này.", "audio": ""}
+  ]
+}

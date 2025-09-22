@@ -1,0 +1,30 @@
+{
+  "id": "hospital-n4",
+  "name": "Tại Bệnh viện",
+  "level": "N4",
+  "icon": "🏥",
+  "words": [
+    {"surface": "病院", "romaji": "byouin", "vi": "Bệnh viện", "pos": "noun", "audio": ""},
+    {"surface": "外科", "romaji": "geka", "vi": "Ngoại khoa", "pos": "noun", "audio": ""},
+    {"surface": "内科", "romaji": "naika", "vi": "Nội khoa", "pos": "noun", "audio": ""},
+    {"surface": "看護師", "romaji": "kangoshi", "vi": "Y tá", "pos": "noun", "audio": ""},
+    {"surface": "患者", "romaji": "kanja", "vi": "Bệnh nhân", "pos": "noun", "audio": ""},
+    {"surface": "診断", "romaji": "shindan", "vi": "Chẩn đoán", "pos": "noun", "audio": ""},
+    {"surface": "薬", "romaji": "kusuri", "vi": "Thuốc", "pos": "noun", "audio": ""},
+    {"surface": "注射", "romaji": "chuusha", "vi": "Tiêm thuốc", "pos": "noun", "audio": ""},
+    {"surface": "受付", "romaji": "uketsuke", "vi": "Quầy lễ tân", "pos": "noun", "audio": ""},
+    {"surface": "手術", "romaji": "shujutsu", "vi": "Phẫu thuật", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "この病院は大きいです。", "romaji": "kono byouin wa ookii desu.", "vi": "Bệnh viện này rất lớn.", "audio": ""},
+    {"jp": "外科で手術を受けました。", "romaji": "geka de shujutsu o ukemashita.", "vi": "Tôi đã phẫu thuật ở khoa ngoại.", "audio": ""},
+    {"jp": "内科で診てもらいました。", "romaji": "naika de mite moraimashita.", "vi": "Tôi đã khám ở khoa nội.", "audio": ""},
+    {"jp": "看護師に案内してもらいました。", "romaji": "kangoshi ni annai shite moraimashita.", "vi": "Tôi được y tá hướng dẫn.", "audio": ""},
+    {"jp": "患者は待合室で待っています。", "romaji": "kanja wa machiaishitsu de matte imasu.", "vi": "Bệnh nhân đang chờ ở phòng đợi.", "audio": ""},
+    {"jp": "医者は詳しく診断しました。", "romaji": "isha wa kuwashiku shindan shimashita.", "vi": "Bác sĩ đã chẩn đoán chi tiết.", "audio": ""},
+    {"jp": "薬を飲んでください。", "romaji": "kusuri o nonde kudasai.", "vi": "Hãy uống thuốc.", "audio": ""},
+    {"jp": "注射は少し痛いです。", "romaji": "chuusha wa sukoshi itai desu.", "vi": "Tiêm thuốc hơi đau.", "audio": ""},
+    {"jp": "受付で名前を書きました。", "romaji": "uketsuke de namae o kakimashita.", "vi": "Tôi đã viết tên ở quầy lễ tân.", "audio": ""},
+    {"jp": "明日、手術を受けます。", "romaji": "ashita, shujutsu o ukemasu.", "vi": "Ngày mai tôi sẽ phẫu thuật.", "audio": ""}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "travel_tourism-n3",
+  "name": "Du lịch & Tham quan",
+  "level": "N3",
+  "icon": "🌏",
+  "words": [
+    {"surface": "旅行", "romaji": "ryokou", "vi": "Du lịch", "pos": "noun/verb", "audio": ""},
+    {"surface": "観光", "romaji": "kankou", "vi": "Tham quan", "pos": "noun/verb", "audio": ""},
+    {"surface": "観光地", "romaji": "kankouchi", "vi": "Địa điểm du lịch", "pos": "noun", "audio": ""},
+    {"surface": "名所", "romaji": "meisho", "vi": "Danh lam thắng cảnh", "pos": "noun", "audio": ""},
+    {"surface": "温泉", "romaji": "onsen", "vi": "Suối nước nóng", "pos": "noun", "audio": ""},
+    {"surface": "宿泊", "romaji": "shukuhaku", "vi": "Lưu trú, ở trọ", "pos": "noun/verb", "audio": ""},
+    {"surface": "ホテル", "romaji": "hoteru", "vi": "Khách sạn", "pos": "noun", "audio": ""},
+    {"surface": "旅館", "romaji": "ryokan", "vi": "Nhà trọ kiểu Nhật", "pos": "noun", "audio": ""},
+    {"surface": "予約", "romaji": "yoyaku", "vi": "Đặt trước", "pos": "noun/verb", "audio": ""},
+    {"surface": "案内所", "romaji": "annaijo", "vi": "Trung tâm thông tin", "pos": "noun", "audio": ""},
+    {"surface": "観光客", "romaji": "kankoukyaku", "vi": "Khách du lịch", "pos": "noun", "audio": ""},
+    {"surface": "地図", "romaji": "chizu", "vi": "Bản đồ", "pos": "noun", "audio": ""},
+    {"surface": "土産", "romaji": "omiyage", "vi": "Quà lưu niệm", "pos": "noun", "audio": ""},
+    {"surface": "切符", "romaji": "kippu", "vi": "Vé (tàu, xe...)", "pos": "noun", "audio": ""},
+    {"surface": "旅費", "romaji": "ryohi", "vi": "Chi phí du lịch", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "夏に旅行する予定です。", "romaji": "natsu ni ryokou suru yotei desu.", "vi": "Tôi có kế hoạch đi du lịch vào mùa hè.", "audio": ""},
+    {"jp": "京都で観光しました。", "romaji": "kyouto de kankou shimashita.", "vi": "Tôi đã tham quan ở Kyoto.", "audio": ""},
+    {"jp": "この町は観光地として有名です。", "romaji": "kono machi wa kankouchi toshite yuumei desu.", "vi": "Thị trấn này nổi tiếng là địa điểm du lịch.", "audio": ""},
+    {"jp": "奈良は歴史的な名所が多いです。", "romaji": "nara wa rekishiteki na meisho ga ooi desu.", "vi": "Nara có nhiều danh lam thắng cảnh lịch sử.", "audio": ""},
+    {"jp": "温泉に入ってリラックスしました。", "romaji": "onsen ni haitte rirakkusu shimashita.", "vi": "Tôi đã thư giãn trong suối nước nóng.", "audio": ""},
+    {"jp": "ホテルに宿泊しました。", "romaji": "hoteru ni shukuhaku shimashita.", "vi": "Tôi đã ở lại khách sạn.", "audio": ""},
+    {"jp": "このホテルはとてもきれいです。", "romaji": "kono hoteru wa totemo kirei desu.", "vi": "Khách sạn này rất đẹp.", "audio": ""},
+    {"jp": "旅館で和食を食べました。", "romaji": "ryokan de washoku o tabemashita.", "vi": "Tôi đã ăn đồ Nhật ở ryokan.", "audio": ""},
+    {"jp": "レストランを予約しました。", "romaji": "resutoran o yoyaku shimashita.", "vi": "Tôi đã đặt chỗ nhà hàng.", "audio": ""},
+    {"jp": "駅に案内所があります。", "romaji": "eki ni annaijo ga arimasu.", "vi": "Có trung tâm thông tin ở ga.", "audio": ""},
+    {"jp": "観光客がたくさん来ました。", "romaji": "kankoukyaku ga takusan kimashita.", "vi": "Có rất nhiều khách du lịch đến.", "audio": ""},
+    {"jp": "地図を見て道を探しました。", "romaji": "chizu o mite michi o sagashimashita.", "vi": "Tôi đã xem bản đồ để tìm đường.", "audio": ""},
+    {"jp": "京都で土産を買いました。", "romaji": "kyouto de omiyage o kaimashita.", "vi": "Tôi đã mua quà lưu niệm ở Kyoto.", "audio": ""},
+    {"jp": "切符を二枚買いました。", "romaji": "kippu o nimai kaimashita.", "vi": "Tôi đã mua hai vé.", "audio": ""},
+    {"jp": "旅費が高すぎます。", "romaji": "ryohi ga takasugimasu.", "vi": "Chi phí du lịch quá cao.", "audio": ""}
+  ]
+}

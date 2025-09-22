@@ -1,0 +1,40 @@
+{
+  "id": "positions",
+  "name": "Phương hướng & Vị trí",
+  "level": "N5",
+  "icon": "🧭",
+  "words": [
+    {"surface": "上", "romaji": "ue", "vi": "Trên", "pos": "noun", "audio": ""},
+    {"surface": "下", "romaji": "shita", "vi": "Dưới", "pos": "noun", "audio": ""},
+    {"surface": "前", "romaji": "mae", "vi": "Trước", "pos": "noun", "audio": ""},
+    {"surface": "後ろ", "romaji": "ushiro", "vi": "Sau", "pos": "noun", "audio": ""},
+    {"surface": "右", "romaji": "migi", "vi": "Phải", "pos": "noun", "audio": ""},
+    {"surface": "左", "romaji": "hidari", "vi": "Trái", "pos": "noun", "audio": ""},
+    {"surface": "中", "romaji": "naka", "vi": "Trong", "pos": "noun", "audio": ""},
+    {"surface": "外", "romaji": "soto", "vi": "Ngoài", "pos": "noun", "audio": ""},
+    {"surface": "隣", "romaji": "tonari", "vi": "Bên cạnh", "pos": "noun", "audio": ""},
+    {"surface": "近く", "romaji": "chikaku", "vi": "Gần", "pos": "noun", "audio": ""},
+    {"surface": "間", "romaji": "aida", "vi": "Giữa", "pos": "noun", "audio": ""},
+    {"surface": "東", "romaji": "higashi", "vi": "Phía Đông", "pos": "noun", "audio": ""},
+    {"surface": "西", "romaji": "nishi", "vi": "Phía Tây", "pos": "noun", "audio": ""},
+    {"surface": "南", "romaji": "minami", "vi": "Phía Nam", "pos": "noun", "audio": ""},
+    {"surface": "北", "romaji": "kita", "vi": "Phía Bắc", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "本は机の上にあります。", "romaji": "hon wa tsukue no ue ni arimasu.", "vi": "Quyển sách ở trên bàn.", "audio": ""},
+    {"jp": "猫は椅子の下にいます。", "romaji": "neko wa isu no shita ni imasu.", "vi": "Con mèo ở dưới ghế.", "audio": ""},
+    {"jp": "駅の前に郵便局があります。", "romaji": "eki no mae ni yuubinkyoku ga arimasu.", "vi": "Có một bưu điện ở trước nhà ga.", "audio": ""},
+    {"jp": "家の後ろに木があります。", "romaji": "ie no ushiro ni ki ga arimasu.", "vi": "Có một cái cây ở đằng sau nhà.", "audio": ""},
+    {"jp": "次の角を右に曲がってください。", "romaji": "tsugi no kado o migi ni magatte kudasai.", "vi": "Hãy rẽ phải ở góc tiếp theo.", "audio": ""},
+    {"jp": "郵便局は左にあります。", "romaji": "yuubinkyoku wa hidari ni arimasu.", "vi": "Bưu điện ở bên trái.", "audio": ""},
+    {"jp": "かばんの中に本があります。", "romaji": "kaban no naka ni hon ga arimasu.", "vi": "Trong cặp có sách.", "audio": ""},
+    {"jp": "外は雨が降っています。", "romaji": "soto wa ame ga futteimasu.", "vi": "Bên ngoài trời đang mưa.", "audio": ""},
+    {"jp": "本屋は銀行の隣にあります。", "romaji": "honya wa ginkou no tonari ni arimasu.", "vi": "Hiệu sách ở bên cạnh ngân hàng.", "audio": ""},
+    {"jp": "私の家は学校の近くです。", "romaji": "watashi no ie wa gakkou no chikaku desu.", "vi": "Nhà tôi ở gần trường học.", "audio": ""},
+    {"jp": "銀行はスーパーとデパートの間にあります。", "romaji": "ginkou wa suupaa to depaato no aida ni arimasu.", "vi": "Ngân hàng ở giữa siêu thị và trung tâm thương mại.", "audio": ""},
+    {"jp": "東の出口はどこですか。", "romaji": "higashi no deguchi wa doko desu ka.", "vi": "Lối ra phía Đông ở đâu vậy?", "audio": ""},
+    {"jp": "私の家は駅の西にあります。", "romaji": "watashi no ie wa eki no nishi ni arimasu.", "vi": "Nhà tôi ở phía Tây của nhà ga.", "audio": ""},
+    {"jp": "窓は南にあります。", "romaji": "mado wa minami ni arimasu.", "vi": "Cửa sổ ở hướng Nam.", "audio": ""},
+    {"jp": "北海道は日本の北にあります。", "romaji": "hokkaidou wa nihon no kita ni arimasu.", "vi": "Hokkaido ở phía Bắc của Nhật Bản.", "audio": ""}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cooking_food-n3",
+  "name": "Nấu ăn & Thức ăn",
+  "level": "N3",
+  "icon": "🍲",
+  "words": [
+    {"surface": "料理", "romaji": "ryouri", "vi": "Món ăn, nấu ăn", "pos": "noun/verb", "audio": ""},
+    {"surface": "食材", "romaji": "shokuzai", "vi": "Nguyên liệu nấu ăn", "pos": "noun", "audio": ""},
+    {"surface": "材料", "romaji": "zairyou", "vi": "Vật liệu, nguyên liệu", "pos": "noun", "audio": ""},
+    {"surface": "調味料", "romaji": "choumiryou", "vi": "Gia vị", "pos": "noun", "audio": ""},
+    {"surface": "砂糖", "romaji": "satou", "vi": "Đường", "pos": "noun", "audio": ""},
+    {"surface": "塩", "romaji": "shio", "vi": "Muối", "pos": "noun", "audio": ""},
+    {"surface": "油", "romaji": "abura", "vi": "Dầu", "pos": "noun", "audio": ""},
+    {"surface": "焼く", "romaji": "yaku", "vi": "Nướng, rán", "pos": "verb", "audio": ""},
+    {"surface": "煮る", "romaji": "niru", "vi": "Nấu, ninh", "pos": "verb", "audio": ""},
+    {"surface": "揚げる", "romaji": "ageru", "vi": "Chiên ngập dầu", "pos": "verb", "audio": ""},
+    {"surface": "冷凍", "romaji": "reitou", "vi": "Đông lạnh", "pos": "noun/verb", "audio": ""},
+    {"surface": "保存", "romaji": "hozon", "vi": "Bảo quản", "pos": "noun/verb", "audio": ""},
+    {"surface": "栄養", "romaji": "eiyou", "vi": "Dinh dưỡng", "pos": "noun", "audio": ""},
+    {"surface": "食欲", "romaji": "shokuyoku", "vi": "Sự thèm ăn", "pos": "noun", "audio": ""},
+    {"surface": "味", "romaji": "aji", "vi": "Vị, hương vị", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "日本料理が好きです。", "romaji": "nihon ryouri ga suki desu.", "vi": "Tôi thích món ăn Nhật.", "audio": ""},
+    {"jp": "新鮮な食材を買いました。", "romaji": "shinsen na shokuzai o kaimashita.", "vi": "Tôi đã mua nguyên liệu tươi.", "audio": ""},
+    {"jp": "材料を準備してください。", "romaji": "zairyou o junbi shite kudasai.", "vi": "Hãy chuẩn bị nguyên liệu.", "audio": ""},
+    {"jp": "調味料を加えてください。", "romaji": "choumiryou o kuwaete kudasai.", "vi": "Hãy thêm gia vị vào.", "audio": ""},
+    {"jp": "コーヒーに砂糖を入れます。", "romaji": "koohii ni satou o iremasu.", "vi": "Tôi cho đường vào cà phê.", "audio": ""},
+    {"jp": "スープに塩を少し入れました。", "romaji": "suupu ni shio o sukoshi iremashita.", "vi": "Tôi đã cho một chút muối vào súp.", "audio": ""},
+    {"jp": "油で野菜を炒めました。", "romaji": "abura de yasai o itamemashita.", "vi": "Tôi đã xào rau bằng dầu.", "audio": ""},
+    {"jp": "魚を焼きました。", "romaji": "sakana o yakimashita.", "vi": "Tôi đã nướng cá.", "audio": ""},
+    {"jp": "肉を煮ています。", "romaji": "niku o niteimasu.", "vi": "Tôi đang nấu thịt.", "audio": ""},
+    {"jp": "天ぷらを揚げました。", "romaji": "tenpura o agemashita.", "vi": "Tôi đã chiên tempura.", "audio": ""},
+    {"jp": "肉を冷凍しました。", "romaji": "niku o reitou shimashita.", "vi": "Tôi đã đông lạnh thịt.", "audio": ""},
+    {"jp": "食べ物を保存してください。", "romaji": "tabemono o hozon shite kudasai.", "vi": "Hãy bảo quản thức ăn.", "audio": ""},
+    {"jp": "野菜は栄養があります。", "romaji": "yasai wa eiyou ga arimasu.", "vi": "Rau có nhiều dinh dưỡng.", "audio": ""},
+    {"jp": "今日は食欲がありません。", "romaji": "kyou wa shokuyoku ga arimasen.", "vi": "Hôm nay tôi không có cảm giác thèm ăn.", "audio": ""},
+    {"jp": "このスープはいい味がします。", "romaji": "kono suupu wa ii aji ga shimasu.", "vi": "Súp này có vị ngon.", "audio": ""}
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "giving-receiving-n4",
+  "name": "Cho & Nhận",
+  "level": "N4",
+  "icon": "🎁",
+  "words": [
+    {
+      "surface": "〜てあげる",
+      "romaji": "~te ageru",
+      "vi": "Làm gì cho ai đó (ngang hàng hoặc thấp hơn)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てくれる",
+      "romaji": "~te kureru",
+      "vi": "Ai đó làm gì cho mình (hoặc người thân của mình)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てもらう",
+      "romaji": "~te morau",
+      "vi": "Được ai đó làm gì cho mình",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜ていただく",
+      "romaji": "~te itadaku",
+      "vi": "Được ai đó (bề trên) làm gì cho (khiêm nhường)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てくださる",
+      "romaji": "~te kudasaru",
+      "vi": "(Bề trên) làm gì cho mình (tôn kính)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てさしあげる",
+      "romaji": "~te sashiageru",
+      "vi": "Làm gì cho người trên (khiêm nhường)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てやる",
+      "romaji": "~te yaru",
+      "vi": "Làm gì cho người dưới/con vật/cây cối",
+      "pos": "grammar pattern",
+      "audio": ""
+    }
+  ],
+  "sentences": [
+    {
+      "jp": "私は妹に宿題を手伝ってあげました。",
+      "romaji": "watashi wa imouto ni shukudai o tetsudatte agemashita.",
+      "vi": "Tôi đã giúp em gái làm bài tập về nhà.",
+      "audio": ""
+    },
+    {
+      "jp": "友達が私の国から本を送ってくれました。",
+      "romaji": "tomodachi ga watashi no kuni kara hon o okutte kuremashita.",
+      "vi": "Bạn tôi đã gửi sách cho tôi từ nước của anh ấy.",
+      "audio": ""
+    },
+    {
+      "jp": "私は山田さんに日本語を教えてもらいました。",
+      "romaji": "watashi wa yamada-san ni nihongo o oshiete moraimashita.",
+      "vi": "Tôi đã được anh Yamada dạy cho tiếng Nhật.",
+      "audio": ""
+    },
+    {
+      "jp": "私は先生に作文を直していただきました。",
+      "romaji": "watashi wa sensei ni sakubun o naoshite itadakimashita.",
+      "vi": "Tôi đã được cô giáo sửa bài văn cho.",
+      "audio": ""
+    },
+    {
+      "jp": "部長が仕事の資料をコピーしてくださいました。",
+      "romaji": "buchou ga shigoto no shiryou o kopii shite kudasaimashita.",
+      "vi": "Trưởng phòng đã photo tài liệu công việc cho tôi.",
+      "audio": ""
+    },
+    {
+      "jp": "私は社長の荷物を持ってさしあげました。",
+      "romaji": "watashi wa shachou no nimotsu o motte sashiagemashita.",
+      "vi": "Tôi đã xách hành lý cho giám đốc.",
+      "audio": ""
+    },
+    {
+      "jp": "私は犬に新しいおもちゃを買ってやりました。",
+      "romaji": "watashi wa inu ni atarashii omocha o katte yarimashita.",
+      "vi": "Tôi đã mua đồ chơi mới cho con chó.",
+      "audio": ""
+    }
+  ]
+}

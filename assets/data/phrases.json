@@ -1,0 +1,40 @@
+{
+  "title": "JP–VI Phrases",
+  "languagePair": "JP-VI",
+  "items": [
+    {
+      "id": "p001",
+      "jp": "おはようございます。",
+      "hiragana": "おはようございます。",
+      "romaji": "ohayou gozaimasu.",
+      "vi": "Chào buổi sáng.",
+      "audio": "https://example.com/audio/p001.mp3"
+    },
+    {
+      "id": "p002",
+      "jp": "ありがとうございます。",
+      "hiragana": "ありがとうございます。",
+      "romaji": "arigatou gozaimasu.",
+      "vi": "Cảm ơn bạn.",
+      "audio": "https://example.com/audio/p002.mp3"
+    },
+    {
+      "id": "p003",
+      "jp": "すみません。",
+      "hiragana": "すみません。",
+      "romaji": "sumimasen.",
+      "vi": "Xin lỗi/Cho tôi hỏi.",
+      "audio": "https://example.com/audio/p003.mp3"
+    },
+    {
+      "id": "p004",
+      "jp": "お願いします。",
+      "hiragana": "おねがいします。",
+      "romaji": "onegaishimasu.",
+      "vi": "Làm ơn/nhờ bạn.",
+      "audio": "https://example.com/audio/p004.mp3"
+    }
+  ]
+}
+
+

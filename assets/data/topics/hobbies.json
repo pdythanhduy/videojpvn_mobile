@@ -1,0 +1,37 @@
+{
+  "id": "hobbies",
+  "name": "Sở thích & Hoạt động",
+  "level": "N5",
+  "icon": "⚽",
+  "words": [
+    {"surface": "趣味", "romaji": "shumi", "vi": "Sở thích", "pos": "noun", "audio": ""},
+    {"surface": "スポーツ", "romaji": "supootsu", "vi": "Thể thao", "pos": "noun", "audio": ""},
+    {"surface": "音楽", "romaji": "ongaku", "vi": "Âm nhạc", "pos": "noun", "audio": ""},
+    {"surface": "歌", "romaji": "uta", "vi": "Bài hát", "pos": "noun", "audio": ""},
+    {"surface": "映画", "romaji": "eiga", "vi": "Phim", "pos": "noun", "audio": ""},
+    {"surface": "旅行", "romaji": "ryokou", "vi": "Du lịch", "pos": "noun", "audio": ""},
+    {"surface": "散歩", "romaji": "sanpo", "vi": "Đi dạo", "pos": "noun", "audio": ""},
+    {"surface": "買い物", "romaji": "kaimono", "vi": "Mua sắm", "pos": "noun", "audio": ""},
+    {"surface": "料理", "romaji": "ryouri", "vi": "Nấu ăn", "pos": "noun", "audio": ""},
+    {"surface": "読む", "romaji": "yomu", "vi": "Đọc", "pos": "verb", "audio": ""},
+    {"surface": "聞く", "romaji": "kiku", "vi": "Nghe", "pos": "verb", "audio": ""},
+    {"surface": "見る", "romaji": "miru", "vi": "Xem", "pos": "verb", "audio": ""},
+    {"surface": "する", "romaji": "suru", "vi": "Chơi (thể thao); làm", "pos": "verb", "audio": ""},
+    {"surface": "撮る", "romaji": "toru", "vi": "Chụp (ảnh)", "pos": "verb", "audio": ""},
+    {"surface": "作る", "romaji": "tsukuru", "vi": "Làm; chế biến", "pos": "verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "趣味は何ですか。", "romaji": "shumi wa nan desu ka.", "vi": "Sở thích của bạn là gì?", "audio": ""},
+    {"jp": "どんなスポーツをしますか。", "romaji": "donna supootsu o shimasu ka.", "vi": "Bạn chơi môn thể thao nào?", "audio": ""},
+    {"jp": "私の趣味は音楽を聞くことです。", "romaji": "watashi no shumi wa ongaku o kiku koto desu.", "vi": "Sở thích của tôi là nghe nhạc.", "audio": ""},
+    {"jp": "カラオケで歌を歌います。", "romaji": "karaoke de uta o utaimasu.", "vi": "Tôi hát ở quán karaoke.", "audio": ""},
+    {"jp": "週末はよく映画を見ます。", "romaji": "shuumatsu wa yoku eiga o mimasu.", "vi": "Cuối tuần tôi thường xem phim.", "audio": ""},
+    {"jp": "来年、日本へ旅行したいです。", "romaji": "rainen, nihon e ryokou shitai desu.", "vi": "Năm sau tôi muốn đi du lịch Nhật Bản.", "audio": ""},
+    {"jp": "公園を散歩するのが好きです。", "romaji": "kouen o sanpo suru no ga suki desu.", "vi": "Tôi thích đi dạo ở công viên.", "audio": ""},
+    {"jp": "休みの日には買い物をします。", "romaji": "yasumi no hi niwa kaimono o shimasu.", "vi": "Vào ngày nghỉ tôi đi mua sắm.", "audio": ""},
+    {"jp": "休みの日には料理を作ります。", "romaji": "yasumi no hi niwa ryouri o tsukurimasu.", "vi": "Vào ngày nghỉ tôi nấu ăn.", "audio": ""},
+    {"jp": "毎日、本を読みます。", "romaji": "mainichi, hon o yomimasu.", "vi": "Tôi đọc sách mỗi ngày.", "audio": ""},
+    {"jp": "写真を見るのが好きです。", "romaji": "shashin o miru no ga suki desu.", "vi": "Tôi thích xem ảnh.", "audio": ""},
+    {"jp": "友達と写真を撮ります。", "romaji": "tomodachi to shashin o torimasu.", "vi": "Tôi chụp ảnh với bạn bè.", "audio": ""}
+  ]
+}

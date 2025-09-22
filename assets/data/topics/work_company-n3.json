@@ -1,0 +1,40 @@
+{
+  "id": "work_company-n3",
+  "name": "Công việc & Công ty",
+  "level": "N3",
+  "icon": "🏢",
+  "words": [
+    {"surface": "会社", "romaji": "kaisha", "vi": "Công ty", "pos": "noun", "audio": ""},
+    {"surface": "職場", "romaji": "shokuba", "vi": "Nơi làm việc", "pos": "noun", "audio": ""},
+    {"surface": "同僚", "romaji": "douryou", "vi": "Đồng nghiệp", "pos": "noun", "audio": ""},
+    {"surface": "上司", "romaji": "joushi", "vi": "Cấp trên", "pos": "noun", "audio": ""},
+    {"surface": "部長", "romaji": "buchou", "vi": "Trưởng phòng", "pos": "noun", "audio": ""},
+    {"surface": "会議", "romaji": "kaigi", "vi": "Cuộc họp", "pos": "noun", "audio": ""},
+    {"surface": "報告", "romaji": "houkoku", "vi": "Báo cáo", "pos": "noun/verb", "audio": ""},
+    {"surface": "資料", "romaji": "shiryou", "vi": "Tài liệu", "pos": "noun", "audio": ""},
+    {"surface": "締め切り", "romaji": "shimekiri", "vi": "Hạn chót", "pos": "noun", "audio": ""},
+    {"surface": "残業", "romaji": "zangyou", "vi": "Làm thêm giờ", "pos": "noun", "audio": ""},
+    {"surface": "出張", "romaji": "shucchou", "vi": "Đi công tác", "pos": "noun/verb", "audio": ""},
+    {"surface": "昇進", "romaji": "shoushin", "vi": "Thăng chức", "pos": "noun/verb", "audio": ""},
+    {"surface": "退職", "romaji": "taishoku", "vi": "Nghỉ việc, nghỉ hưu", "pos": "noun/verb", "audio": ""},
+    {"surface": "給料", "romaji": "kyuuryou", "vi": "Lương", "pos": "noun", "audio": ""},
+    {"surface": "契約", "romaji": "keiyaku", "vi": "Hợp đồng", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "大きな会社に勤めています。", "romaji": "ookina kaisha ni tsutometeimasu.", "vi": "Tôi làm việc ở một công ty lớn.", "audio": ""},
+    {"jp": "職場の雰囲気はとてもいいです。", "romaji": "shokuba no fun'iki wa totemo ii desu.", "vi": "Không khí nơi làm việc rất tốt.", "audio": ""},
+    {"jp": "同僚と一緒に昼ご飯を食べました。", "romaji": "douryou to issho ni hirugohan o tabemashita.", "vi": "Tôi đã ăn trưa cùng đồng nghiệp.", "audio": ""},
+    {"jp": "上司に報告しました。", "romaji": "joushi ni houkoku shimashita.", "vi": "Tôi đã báo cáo với cấp trên.", "audio": ""},
+    {"jp": "部長はとても厳しいです。", "romaji": "buchou wa totemo kibishii desu.", "vi": "Trưởng phòng rất nghiêm khắc.", "audio": ""},
+    {"jp": "毎週月曜日に会議があります。", "romaji": "maishuu getsuyoubi ni kaigi ga arimasu.", "vi": "Mỗi thứ Hai đều có cuộc họp.", "audio": ""},
+    {"jp": "明日までに報告を提出してください。", "romaji": "ashita made ni houkoku o teishutsu shite kudasai.", "vi": "Hãy nộp báo cáo trước ngày mai.", "audio": ""},
+    {"jp": "会議のために資料を準備しました。", "romaji": "kaigi no tame ni shiryou o junbi shimashita.", "vi": "Tôi đã chuẩn bị tài liệu cho cuộc họp.", "audio": ""},
+    {"jp": "締め切りに間に合いませんでした。", "romaji": "shimekiri ni maniaimasen deshita.", "vi": "Tôi đã không kịp hạn chót.", "audio": ""},
+    {"jp": "昨日は3時間残業しました。", "romaji": "kinou wa sanjikan zangyou shimashita.", "vi": "Hôm qua tôi đã làm thêm 3 giờ.", "audio": ""},
+    {"jp": "来週、大阪へ出張します。", "romaji": "raishuu, oosaka e shucchou shimasu.", "vi": "Tuần sau tôi sẽ đi công tác Osaka.", "audio": ""},
+    {"jp": "彼は昇進して課長になりました。", "romaji": "kare wa shoushin shite kachou ni narimashita.", "vi": "Anh ấy được thăng chức thành trưởng nhóm.", "audio": ""},
+    {"jp": "父は去年退職しました。", "romaji": "chichi wa kyonen taishoku shimashita.", "vi": "Cha tôi đã nghỉ việc năm ngoái.", "audio": ""},
+    {"jp": "給料は毎月振り込まれます。", "romaji": "kyuuryou wa maitsuki furikomararemasu.", "vi": "Tiền lương được chuyển khoản hàng tháng.", "audio": ""},
+    {"jp": "新しい契約を結びました。", "romaji": "atarashii keiyaku o musubimashita.", "vi": "Chúng tôi đã ký hợp đồng mới.", "audio": ""}
+  ]
+}

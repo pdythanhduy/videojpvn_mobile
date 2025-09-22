@@ -1,0 +1,38 @@
+{
+  "id": "classroom",
+  "name": "Trong lớp học",
+  "level": "N5",
+  "icon": "🏫",
+  "words": [
+    {"surface": "教室", "romaji": "kyoushitsu", "vi": "Phòng học", "pos": "noun", "audio": ""},
+    {"surface": "先生", "romaji": "sensei", "vi": "Giáo viên", "pos": "noun", "audio": ""},
+    {"surface": "学生", "romaji": "gakusei", "vi": "Học sinh, sinh viên", "pos": "noun", "audio": ""},
+    {"surface": "机", "romaji": "tsukue", "vi": "Cái bàn", "pos": "noun", "audio": ""},
+    {"surface": "椅子", "romaji": "isu", "vi": "Cái ghế", "pos": "noun", "audio": ""},
+    {"surface": "本", "romaji": "hon", "vi": "Sách", "pos": "noun", "audio": ""},
+    {"surface": "ノート", "romaji": "nooto", "vi": "Vở", "pos": "noun", "audio": ""},
+    {"surface": "ペン", "romaji": "pen", "vi": "Bút", "pos": "noun", "audio": ""},
+    {"surface": "鉛筆", "romaji": "enpitsu", "vi": "Bút chì", "pos": "noun", "audio": ""},
+    {"surface": "辞書", "romaji": "jisho", "vi": "Từ điển", "pos": "noun", "audio": ""},
+    {"surface": "読む", "romaji": "yomu", "vi": "Đọc", "pos": "verb", "audio": ""},
+    {"surface": "書く", "romaji": "kaku", "vi": "Viết", "pos": "verb", "audio": ""},
+    {"surface": "聞く", "romaji": "kiku", "vi": "Nghe", "pos": "verb", "audio": ""},
+    {"surface": "話す", "romaji": "hanasu", "vi": "Nói", "pos": "verb", "audio": ""},
+    {"surface": "勉強します", "romaji": "benkyou shimasu", "vi": "Học", "pos": "verb", "audio": ""},
+    {"surface": "宿題", "romaji": "shukudai", "vi": "Bài tập về nhà", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "教室に学生がいます。", "romaji": "kyoushitsu ni gakusei ga imasu.", "vi": "Có học sinh ở trong lớp học.", "audio": ""},
+    {"jp": "先生の話を聞いてください。", "romaji": "sensei no hanashi o kiite kudasai.", "vi": "Hãy nghe giáo viên nói.", "audio": ""},
+    {"jp": "机の上に本があります。", "romaji": "tsukue no ue ni hon ga arimasu.", "vi": "Có một quyển sách ở trên bàn.", "audio": ""},
+    {"jp": "その椅子に座ってください。", "romaji": "sono isu ni suwatte kudasai.", "vi": "Xin hãy ngồi vào chiếc ghế đó.", "audio": ""},
+    {"jp": "ノートに名前を書いてください。", "romaji": "nooto ni namae o kaite kudasai.", "vi": "Hãy viết tên vào vở.", "audio": ""},
+    {"jp": "ペンを貸してください。", "romaji": "pen o kashite kudasai.", "vi": "Làm ơn cho tôi mượn bút.", "audio": ""},
+    {"jp": "鉛筆で書きます。", "romaji": "enpitsu de kakimasu.", "vi": "Tôi viết bằng bút chì.", "audio": ""},
+    {"jp": "この言葉を辞書で調べます。", "romaji": "kono kotoba o jisho de shirabemasu.", "vi": "Tôi sẽ tra từ này trong từ điển.", "audio": ""},
+    {"jp": "毎日、本を読みますか。", "romaji": "mainichi, hon o yomimasu ka.", "vi": "Bạn có đọc sách mỗi ngày không?", "audio": ""},
+    {"jp": "友達と日本語で話します。", "romaji": "tomodachi to nihongo de hanashimasu.", "vi": "Tôi nói chuyện với bạn bè bằng tiếng Nhật.", "audio": ""},
+    {"jp": "家で日本語を勉強します。", "romaji": "ie de nihongo o benkyou shimasu.", "vi": "Tôi học tiếng Nhật ở nhà.", "audio": ""},
+    {"jp": "宿題は難しいですか。", "romaji": "shukudai wa muzukashii desu ka.", "vi": "Bài tập về nhà có khó không?", "audio": ""}
+  ]
+}

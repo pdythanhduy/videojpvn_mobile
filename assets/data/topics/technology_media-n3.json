@@ -1,0 +1,40 @@
+{
+  "id": "technology_media-n3",
+  "name": "Công nghệ & Truyền thông",
+  "level": "N3",
+  "icon": "📱",
+  "words": [
+    {"surface": "技術", "romaji": "gijutsu", "vi": "Kỹ thuật, công nghệ", "pos": "noun", "audio": ""},
+    {"surface": "情報", "romaji": "jouhou", "vi": "Thông tin", "pos": "noun", "audio": ""},
+    {"surface": "通信", "romaji": "tsuushin", "vi": "Truyền thông, liên lạc", "pos": "noun", "audio": ""},
+    {"surface": "発明", "romaji": "hatsumei", "vi": "Phát minh", "pos": "noun/verb", "audio": ""},
+    {"surface": "開発", "romaji": "kaihatsu", "vi": "Phát triển", "pos": "noun/verb", "audio": ""},
+    {"surface": "インターネット", "romaji": "intānetto", "vi": "Internet", "pos": "noun", "audio": ""},
+    {"surface": "スマートフォン", "romaji": "sumātofon", "vi": "Điện thoại thông minh", "pos": "noun", "audio": ""},
+    {"surface": "人工知能", "romaji": "jinkou chinou", "vi": "Trí tuệ nhân tạo (AI)", "pos": "noun", "audio": ""},
+    {"surface": "ソフトウェア", "romaji": "sofutouea", "vi": "Phần mềm", "pos": "noun", "audio": ""},
+    {"surface": "ハードウェア", "romaji": "hādouea", "vi": "Phần cứng", "pos": "noun", "audio": ""},
+    {"surface": "電波", "romaji": "denpa", "vi": "Sóng điện, tín hiệu", "pos": "noun", "audio": ""},
+    {"surface": "放送", "romaji": "housou", "vi": "Phát sóng", "pos": "noun/verb", "audio": ""},
+    {"surface": "番組", "romaji": "bangumi", "vi": "Chương trình (TV, radio)", "pos": "noun", "audio": ""},
+    {"surface": "報道", "romaji": "houdou", "vi": "Đưa tin, báo cáo", "pos": "noun/verb", "audio": ""},
+    {"surface": "影響", "romaji": "eikyou", "vi": "Ảnh hưởng, tác động", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "新しい技術が開発されました。", "romaji": "atarashii gijutsu ga kaihatsu saremashita.", "vi": "Một công nghệ mới đã được phát triển.", "audio": ""},
+    {"jp": "インターネットで情報を集めます。", "romaji": "intānetto de jouhou o atsumemasu.", "vi": "Tôi thu thập thông tin trên internet.", "audio": ""},
+    {"jp": "通信の速度が速くなりました。", "romaji": "tsuushin no sokudo ga hayaku narimashita.", "vi": "Tốc độ truyền thông đã nhanh hơn.", "audio": ""},
+    {"jp": "日本人が新しい発明をしました。", "romaji": "nihonjin ga atarashii hatsumei o shimashita.", "vi": "Người Nhật đã tạo ra một phát minh mới.", "audio": ""},
+    {"jp": "この会社はソフトウェアを開発しています。", "romaji": "kono kaisha wa sofutouea o kaihatsu shiteimasu.", "vi": "Công ty này đang phát triển phần mềm.", "audio": ""},
+    {"jp": "スマートフォンを使っています。", "romaji": "sumātofon o tsukatteimasu.", "vi": "Tôi đang dùng điện thoại thông minh.", "audio": ""},
+    {"jp": "人工知能が生活を変えています。", "romaji": "jinkou chinou ga seikatsu o kaeteimasu.", "vi": "Trí tuệ nhân tạo đang thay đổi cuộc sống.", "audio": ""},
+    {"jp": "新しいハードウェアを購入しました。", "romaji": "atarashii hādouea o kounyuu shimashita.", "vi": "Tôi đã mua phần cứng mới.", "audio": ""},
+    {"jp": "電波が届きません。", "romaji": "denpa ga todokimasen.", "vi": "Không có tín hiệu sóng điện.", "audio": ""},
+    {"jp": "テレビで番組を見ました。", "romaji": "terebi de bangumi o mimashita.", "vi": "Tôi đã xem chương trình trên TV.", "audio": ""},
+    {"jp": "ラジオで音楽を放送しています。", "romaji": "rajio de ongaku o housou shiteimasu.", "vi": "Radio đang phát sóng nhạc.", "audio": ""},
+    {"jp": "ニュースで報道されました。", "romaji": "nyuusu de houdou saremashita.", "vi": "Tin tức đã được đưa tin.", "audio": ""},
+    {"jp": "技術の進歩は社会に大きな影響を与えます。", "romaji": "gijutsu no shinpo wa shakai ni ookina eikyou o ataemasu.", "vi": "Sự tiến bộ công nghệ mang lại ảnh hưởng lớn cho xã hội.", "audio": ""},
+    {"jp": "この番組はとても人気があります。", "romaji": "kono bangumi wa totemo ninki ga arimasu.", "vi": "Chương trình này rất nổi tiếng.", "audio": ""},
+    {"jp": "報道の自由は大切です。", "romaji": "houdou no jiyuu wa taisetsu desu.", "vi": "Tự do báo chí là rất quan trọng.", "audio": ""}
+  ]
+}

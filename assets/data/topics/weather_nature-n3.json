@@ -1,0 +1,40 @@
+{
+  "id": "weather_nature-n3",
+  "name": "Thời tiết & Tự nhiên",
+  "level": "N3",
+  "icon": "⛅",
+  "words": [
+    {"surface": "天気", "romaji": "tenki", "vi": "Thời tiết", "pos": "noun", "audio": ""},
+    {"surface": "気温", "romaji": "kion", "vi": "Nhiệt độ", "pos": "noun", "audio": ""},
+    {"surface": "湿度", "romaji": "shitsudo", "vi": "Độ ẩm", "pos": "noun", "audio": ""},
+    {"surface": "曇り", "romaji": "kumori", "vi": "Trời nhiều mây", "pos": "noun", "audio": ""},
+    {"surface": "雷", "romaji": "kaminari", "vi": "Sấm sét", "pos": "noun", "audio": ""},
+    {"surface": "台風", "romaji": "taifuu", "vi": "Bão", "pos": "noun", "audio": ""},
+    {"surface": "洪水", "romaji": "kouzui", "vi": "Lũ lụt", "pos": "noun", "audio": ""},
+    {"surface": "地震", "romaji": "jishin", "vi": "Động đất", "pos": "noun", "audio": ""},
+    {"surface": "火事", "romaji": "kaji", "vi": "Hỏa hoạn", "pos": "noun", "audio": ""},
+    {"surface": "津波", "romaji": "tsunami", "vi": "Sóng thần", "pos": "noun", "audio": ""},
+    {"surface": "環境", "romaji": "kankyou", "vi": "Môi trường", "pos": "noun", "audio": ""},
+    {"surface": "大気汚染", "romaji": "taiki osen", "vi": "Ô nhiễm không khí", "pos": "noun", "audio": ""},
+    {"surface": "温暖化", "romaji": "ondanka", "vi": "Hiện tượng nóng lên toàn cầu", "pos": "noun", "audio": ""},
+    {"surface": "自然", "romaji": "shizen", "vi": "Tự nhiên", "pos": "noun", "audio": ""},
+    {"surface": "景色", "romaji": "keshiki", "vi": "Phong cảnh", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "今日の天気は晴れです。", "romaji": "kyou no tenki wa hare desu.", "vi": "Thời tiết hôm nay là trời nắng.", "audio": ""},
+    {"jp": "気温が30度を超えました。", "romaji": "kion ga sanjuu do o koemashita.", "vi": "Nhiệt độ đã vượt quá 30 độ.", "audio": ""},
+    {"jp": "湿度が高くて蒸し暑いです。", "romaji": "shitsudo ga takakute mushiatsui desu.", "vi": "Độ ẩm cao nên oi bức.", "audio": ""},
+    {"jp": "今日は曇りです。", "romaji": "kyou wa kumori desu.", "vi": "Hôm nay trời nhiều mây.", "audio": ""},
+    {"jp": "雷が鳴っています。", "romaji": "kaminari ga natteimasu.", "vi": "Sấm đang vang lên.", "audio": ""},
+    {"jp": "台風が近づいています。", "romaji": "taifuu ga chikadzuiteimasu.", "vi": "Bão đang tiến gần.", "audio": ""},
+    {"jp": "洪水で多くの家が被害を受けました。", "romaji": "kouzui de ooku no ie ga higai o ukemashita.", "vi": "Nhiều ngôi nhà bị thiệt hại do lũ lụt.", "audio": ""},
+    {"jp": "昨夜、大きな地震がありました。", "romaji": "sakuya, ookina jishin ga arimashita.", "vi": "Đêm qua đã có một trận động đất lớn.", "audio": ""},
+    {"jp": "火事で建物が燃えました。", "romaji": "kaji de tatemono ga moemashita.", "vi": "Tòa nhà đã cháy do hỏa hoạn.", "audio": ""},
+    {"jp": "津波の警報が出ました。", "romaji": "tsunami no keihou ga demashita.", "vi": "Có cảnh báo sóng thần.", "audio": ""},
+    {"jp": "環境を守ることは大切です。", "romaji": "kankyou o mamoru koto wa taisetsu desu.", "vi": "Bảo vệ môi trường là điều quan trọng.", "audio": ""},
+    {"jp": "大気汚染がひどくなっています。", "romaji": "taiki osen ga hidoku natteimasu.", "vi": "Ô nhiễm không khí đang trở nên nghiêm trọng.", "audio": ""},
+    {"jp": "温暖化が進んでいます。", "romaji": "ondanka ga susundeimasu.", "vi": "Hiện tượng nóng lên toàn cầu đang tiến triển.", "audio": ""},
+    {"jp": "日本の自然はとても美しいです。", "romaji": "nihon no shizen wa totemo utsukushii desu.", "vi": "Thiên nhiên Nhật Bản rất đẹp.", "audio": ""},
+    {"jp": "山から見える景色は最高です。", "romaji": "yama kara mieru keshiki wa saikou desu.", "vi": "Phong cảnh nhìn từ núi thật tuyệt vời.", "audio": ""}
+  ]
+}

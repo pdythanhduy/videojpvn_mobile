@@ -1,0 +1,114 @@
+{
+  "id": "descriptions-n4",
+  "name": "Mô tả & Giải thích",
+  "level": "N4",
+  "icon": "📝",
+  "words": [
+    {
+      "surface": "〜んです",
+      "romaji": "~n desu",
+      "vi": "(Vì)...đó (dùng để giải thích nguyên nhân, nhấn mạnh)",
+      "pos": "expression",
+      "audio": ""
+    },
+    {
+      "surface": "〜ので",
+      "romaji": "~ node",
+      "vi": "Vì... cho nên... (chỉ nguyên nhân, kết quả một cách khách quan, lịch sự)",
+      "pos": "particle",
+      "audio": ""
+    },
+    {
+      "surface": "V (thể khả năng)",
+      "romaji": "V (potential form)",
+      "vi": "Có thể làm gì đó",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てあります",
+      "romaji": "~ te arimasu",
+      "vi": "Có làm sẵn... (diễn tả trạng thái là kết quả của hành động có chủ ý)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜そうです (visual)",
+      "romaji": "~ sou desu (visual)",
+      "vi": "Trông có vẻ... (phán đoán qua vẻ bề ngoài)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜そうです (hearsay)",
+      "romaji": "~ sou desu (hearsay)",
+      "vi": "Nghe nói là... (truyền đạt lại thông tin nghe được)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜てみます",
+      "romaji": "~ te mimasu",
+      "vi": "Thử làm...",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜なります",
+      "romaji": "~ narimasu",
+      "vi": "Trở nên, trở thành",
+      "pos": "grammar pattern",
+      "audio": ""
+    }
+  ],
+  "sentences": [
+    {
+      "jp": "どうして昨日パーティーに来なかったんですか。…頭が痛かったんです。",
+      "romaji": "doushite kinou paatii ni konakatta n desu ka. ...atama ga itakatta n desu.",
+      "vi": "Tại sao hôm qua bạn không đến bữa tiệc vậy? ...Vì tôi đã bị đau đầu.",
+      "audio": ""
+    },
+    {
+      "jp": "日本語が分からないので、英語で話していただけませんか。",
+      "romaji": "nihongo ga wakaranai node, eigo de hanashite itadakemasen ka.",
+      "vi": "Vì tôi không hiểu tiếng Nhật nên bạn có thể nói chuyện bằng tiếng Anh được không?",
+      "audio": ""
+    },
+    {
+      "jp": "彼は納豆が食べられません。",
+      "romaji": "kare wa nattou ga taberaremasen.",
+      "vi": "Anh ấy không thể ăn được natto.",
+      "audio": ""
+    },
+    {
+      "jp": "旅行の前に、ホテルの部屋が予約してあります。",
+      "romaji": "ryokou no mae ni, hoteru no heya ga yoyaku shite arimasu.",
+      "vi": "Trước chuyến du lịch, phòng khách sạn đã được đặt sẵn.",
+      "audio": ""
+    },
+    {
+      "jp": "このケーキは美味しそうですね。",
+      "romaji": "kono keeki wa oishisou desu ne.",
+      "vi": "Cái bánh này trông có vẻ ngon nhỉ.",
+      "audio": ""
+    },
+    {
+      "jp": "天気予報によると、明日は雨が降るそうです。",
+      "romaji": "tenki yohou ni yoru to, ashita wa ame ga furu sou desu.",
+      "vi": "Theo dự báo thời tiết, nghe nói ngày mai trời sẽ mưa.",
+      "audio": ""
+    },
+    {
+      "jp": "この服、着てみてもいいですか。",
+      "romaji": "kono fuku, kite mite mo ii desu ka.",
+      "vi": "Cái áo này, tôi mặc thử có được không?",
+      "audio": ""
+    },
+    {
+      "jp": "毎日練習して、日本語が上手になりました。",
+      "romaji": "mainichi renshuu shite, nihongo ga jouzu ni narimashita.",
+      "vi": "Vì luyện tập mỗi ngày nên tiếng Nhật của tôi đã trở nên giỏi hơn.",
+      "audio": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dreams_future-n3",
+  "name": "Ước mơ & Tương lai",
+  "level": "N3",
+  "icon": "🌟",
+  "words": [
+    {"surface": "将来", "romaji": "shourai", "vi": "Tương lai (gần)", "pos": "noun", "audio": ""},
+    {"surface": "未来", "romaji": "mirai", "vi": "Tương lai (xa, rộng lớn)", "pos": "noun", "audio": ""},
+    {"surface": "夢", "romaji": "yume", "vi": "Giấc mơ, ước mơ", "pos": "noun", "audio": ""},
+    {"surface": "目標", "romaji": "mokuhyou", "vi": "Mục tiêu", "pos": "noun", "audio": ""},
+    {"surface": "希望", "romaji": "kibou", "vi": "Hy vọng, nguyện vọng", "pos": "noun", "audio": ""},
+    {"surface": "計画", "romaji": "keikaku", "vi": "Kế hoạch", "pos": "noun", "audio": ""},
+    {"surface": "努力", "romaji": "doryoku", "vi": "Nỗ lực", "pos": "noun/verb", "audio": ""},
+    {"surface": "挑戦", "romaji": "chousen", "vi": "Thử thách, sự thử sức", "pos": "noun/verb", "audio": ""},
+    {"surface": "成功", "romaji": "seikou", "vi": "Thành công", "pos": "noun/verb", "audio": ""},
+    {"surface": "失敗", "romaji": "shippai", "vi": "Thất bại", "pos": "noun/verb", "audio": ""},
+    {"surface": "進学", "romaji": "shingaku", "vi": "Học lên cao hơn", "pos": "noun/verb", "audio": ""},
+    {"surface": "就職", "romaji": "shuushoku", "vi": "Xin việc, có việc làm", "pos": "noun/verb", "audio": ""},
+    {"surface": "独立", "romaji": "dokuritsu", "vi": "Độc lập, tự lập", "pos": "noun/verb", "audio": ""},
+    {"surface": "引退", "romaji": "intai", "vi": "Về hưu, giải nghệ", "pos": "noun/verb", "audio": ""},
+    {"surface": "人生", "romaji": "jinsei", "vi": "Cuộc đời", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "将来は先生になりたいです。", "romaji": "shourai wa sensei ni naritai desu.", "vi": "Tương lai tôi muốn trở thành giáo viên.", "audio": ""},
+    {"jp": "未来は誰にも分かりません。", "romaji": "mirai wa dare ni mo wakarimasen.", "vi": "Không ai biết được tương lai.", "audio": ""},
+    {"jp": "子供の頃の夢は医者になることでした。", "romaji": "kodomo no koro no yume wa isha ni naru koto deshita.", "vi": "Ước mơ thời nhỏ của tôi là trở thành bác sĩ.", "audio": ""},
+    {"jp": "今年の目標を立てました。", "romaji": "kotoshi no mokuhyou o tatemashita.", "vi": "Tôi đã đặt ra mục tiêu cho năm nay.", "audio": ""},
+    {"jp": "希望を持って頑張りましょう。", "romaji": "kibou o motte ganbarimashou.", "vi": "Hãy giữ hy vọng và cố gắng.", "audio": ""},
+    {"jp": "旅行の計画を立てています。", "romaji": "ryokou no keikaku o tateteimasu.", "vi": "Tôi đang lập kế hoạch du lịch.", "audio": ""},
+    {"jp": "努力すれば夢はかないます。", "romaji": "doryoku sureba yume wa kanaimasu.", "vi": "Nếu nỗ lực thì ước mơ sẽ thành hiện thực.", "audio": ""},
+    {"jp": "新しいことに挑戦したいです。", "romaji": "atarashii koto ni chousen shitai desu.", "vi": "Tôi muốn thử thách những điều mới.", "audio": ""},
+    {"jp": "努力の結果、成功しました。", "romaji": "doryoku no kekka, seikou shimashita.", "vi": "Nhờ nỗ lực, tôi đã thành công.", "audio": ""},
+    {"jp": "一度失敗しても諦めません。", "romaji": "ichido shippai shite mo akirame masen.", "vi": "Dù thất bại một lần tôi cũng không bỏ cuộc.", "audio": ""},
+    {"jp": "大学に進学する予定です。", "romaji": "daigaku ni shingaku suru yotei desu.", "vi": "Tôi dự định học tiếp lên đại học.", "audio": ""},
+    {"jp": "来年就職するつもりです。", "romaji": "rainen shuushoku suru tsumori desu.", "vi": "Năm sau tôi định đi xin việc.", "audio": ""},
+    {"jp": "独立して自分の店を開きたいです。", "romaji": "dokuritsu shite jibun no mise o hirakitai desu.", "vi": "Tôi muốn tự lập và mở cửa hàng riêng.", "audio": ""},
+    {"jp": "彼は来月引退します。", "romaji": "kare wa raigetsu intai shimasu.", "vi": "Anh ấy sẽ về hưu vào tháng sau.", "audio": ""},
+    {"jp": "人生は一度きりです。", "romaji": "jinsei wa ichido kiri desu.", "vi": "Cuộc đời chỉ có một lần.", "audio": ""}
+  ]
+}

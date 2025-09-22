@@ -1,0 +1,40 @@
+{
+  "id": "culture_tradition-n3",
+  "name": "Văn hóa & Truyền thống",
+  "level": "N3",
+  "icon": "🎎",
+  "words": [
+    {"surface": "文化", "romaji": "bunka", "vi": "Văn hóa", "pos": "noun", "audio": ""},
+    {"surface": "伝統", "romaji": "dentou", "vi": "Truyền thống", "pos": "noun", "audio": ""},
+    {"surface": "習慣", "romaji": "shuukan", "vi": "Tập quán, thói quen", "pos": "noun", "audio": ""},
+    {"surface": "行事", "romaji": "gyouji", "vi": "Sự kiện, lễ hội", "pos": "noun", "audio": ""},
+    {"surface": "祭り", "romaji": "matsuri", "vi": "Lễ hội", "pos": "noun", "audio": ""},
+    {"surface": "儀式", "romaji": "gishiki", "vi": "Nghi thức, nghi lễ", "pos": "noun", "audio": ""},
+    {"surface": "神社", "romaji": "jinja", "vi": "Đền thần", "pos": "noun", "audio": ""},
+    {"surface": "仏教", "romaji": "bukkyou", "vi": "Phật giáo", "pos": "noun", "audio": ""},
+    {"surface": "神道", "romaji": "shintou", "vi": "Thần đạo", "pos": "noun", "audio": ""},
+    {"surface": "伝説", "romaji": "densetsu", "vi": "Truyền thuyết", "pos": "noun", "audio": ""},
+    {"surface": "文化財", "romaji": "bunkazai", "vi": "Di sản văn hóa", "pos": "noun", "audio": ""},
+    {"surface": "伝統工芸", "romaji": "dentou kougei", "vi": "Thủ công truyền thống", "pos": "noun", "audio": ""},
+    {"surface": "和服", "romaji": "wafuku", "vi": "Trang phục truyền thống Nhật", "pos": "noun", "audio": ""},
+    {"surface": "礼儀", "romaji": "reigi", "vi": "Lễ nghi, phép lịch sự", "pos": "noun", "audio": ""},
+    {"surface": "風習", "romaji": "fuushuu", "vi": "Phong tục", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "日本の文化はとても多様です。", "romaji": "nihon no bunka wa totemo tayou desu.", "vi": "Văn hóa Nhật Bản rất đa dạng.", "audio": ""},
+    {"jp": "お正月は日本の伝統です。", "romaji": "oshougatsu wa nihon no dentou desu.", "vi": "Tết Nguyên đán là truyền thống của Nhật Bản.", "audio": ""},
+    {"jp": "食事の習慣が国によって違います。", "romaji": "shokuji no shuukan ga kuni ni yotte chigaimasu.", "vi": "Tập quán ăn uống khác nhau tùy theo quốc gia.", "audio": ""},
+    {"jp": "学校で伝統的な行事があります。", "romaji": "gakkou de dentouteki na gyouji ga arimasu.", "vi": "Ở trường có những sự kiện truyền thống.", "audio": ""},
+    {"jp": "夏祭りに参加しました。", "romaji": "natsu matsuri ni sanka shimashita.", "vi": "Tôi đã tham gia lễ hội mùa hè.", "audio": ""},
+    {"jp": "結婚の儀式が行われました。", "romaji": "kekkon no gishiki ga okonawaremashita.", "vi": "Nghi thức kết hôn đã được tổ chức.", "audio": ""},
+    {"jp": "神社でお参りしました。", "romaji": "jinja de omairi shimashita.", "vi": "Tôi đã viếng đền thần.", "audio": ""},
+    {"jp": "仏教を勉強しています。", "romaji": "bukkyou o benkyou shiteimasu.", "vi": "Tôi đang học về Phật giáo.", "audio": ""},
+    {"jp": "神道は日本の宗教の一つです。", "romaji": "shintou wa nihon no shuu kyuu no hitotsu desu.", "vi": "Thần đạo là một trong những tôn giáo của Nhật.", "audio": ""},
+    {"jp": "古い伝説を聞きました。", "romaji": "furui densetsu o kikimashita.", "vi": "Tôi đã nghe một truyền thuyết cổ xưa.", "audio": ""},
+    {"jp": "文化財を守ることは大切です。", "romaji": "bunkazai o mamoru koto wa taisetsu desu.", "vi": "Việc bảo tồn di sản văn hóa là quan trọng.", "audio": ""},
+    {"jp": "伝統工芸を見学しました。", "romaji": "dentou kougei o kengaku shimashita.", "vi": "Tôi đã tham quan nghề thủ công truyền thống.", "audio": ""},
+    {"jp": "和服を着て写真を撮りました。", "romaji": "wafuku o kite shashin o torimashita.", "vi": "Tôi đã mặc trang phục truyền thống Nhật và chụp ảnh.", "audio": ""},
+    {"jp": "礼儀を大切にしましょう。", "romaji": "reigi o taisetsu ni shimashou.", "vi": "Hãy coi trọng lễ nghi.", "audio": ""},
+    {"jp": "地域の風習を学びました。", "romaji": "chiiki no fuushuu o manabimashita.", "vi": "Tôi đã học về phong tục của địa phương.", "audio": ""}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "food_drink",
+  "name": "Đồ ăn & Thức uống",
+  "level": "N5",
+  "icon": "🍔",
+  "words": [
+    {"surface": "食べ物", "romaji": "tabemono", "vi": "Đồ ăn", "pos": "noun", "audio": ""},
+    {"surface": "飲み物", "romaji": "nomimono", "vi": "Đồ uống", "pos": "noun", "audio": ""},
+    {"surface": "ご飯", "romaji": "gohan", "vi": "Cơm; bữa ăn", "pos": "noun", "audio": ""},
+    {"surface": "パン", "romaji": "pan", "vi": "Bánh mì", "pos": "noun", "audio": ""},
+    {"surface": "肉", "romaji": "niku", "vi": "Thịt", "pos": "noun", "audio": ""},
+    {"surface": "魚", "romaji": "sakana", "vi": "Cá", "pos": "noun", "audio": ""},
+    {"surface": "野菜", "romaji": "yasai", "vi": "Rau", "pos": "noun", "audio": ""},
+    {"surface": "果物", "romaji": "kudamono", "vi": "Trái cây", "pos": "noun", "audio": ""},
+    {"surface": "卵", "romaji": "tamago", "vi": "Trứng", "pos": "noun", "audio": ""},
+    {"surface": "水", "romaji": "mizu", "vi": "Nước", "pos": "noun", "audio": ""},
+    {"surface": "お茶", "romaji": "ocha", "vi": "Trà", "pos": "noun", "audio": ""},
+    {"surface": "牛乳", "romaji": "gyuunyuu", "vi": "Sữa bò", "pos": "noun", "audio": ""},
+    {"surface": "ジュース", "romaji": "juusu", "vi": "Nước ép", "pos": "noun", "audio": ""},
+    {"surface": "食べる", "romaji": "taberu", "vi": "Ăn", "pos": "verb", "audio": ""},
+    {"surface": "飲む", "romaji": "nomu", "vi": "Uống", "pos": "verb", "audio": ""},
+    {"surface": "おいしい", "romaji": "oishii", "vi": "Ngon", "pos": "adj", "audio": ""},
+    {"surface": "レストラン", "romaji": "resutoran", "vi": "Nhà hàng", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "好きな食べ物は何ですか。", "romaji": "suki na tabemono wa nan desu ka.", "vi": "Đồ ăn yêu thích của bạn là gì?", "audio": ""},
+    {"jp": "何か飲み物が欲しいです。", "romaji": "nanika nomimono ga hoshii desu.", "vi": "Tôi muốn uống một thứ gì đó.", "audio": ""},
+    {"jp": "朝ご飯にパンと卵を食べます。", "romaji": "asagohan ni pan to tamago o tabemasu.", "vi": "Tôi ăn bánh mì và trứng cho bữa sáng.", "audio": ""},
+    {"jp": "肉と魚とどちらが好きですか。", "romaji": "niku to sakana to dochira ga suki desu ka.", "vi": "Bạn thích thịt hay cá hơn?", "audio": ""},
+    {"jp": "私は野菜が好きじゃないです。", "romaji": "watashi wa yasai ga suki janai desu.", "vi": "Tôi không thích rau.", "audio": ""},
+    {"jp": "毎日、果物を食べます。", "romaji": "mainichi, kudamono o tabemasu.", "vi": "Tôi ăn trái cây mỗi ngày.", "audio": ""},
+    {"jp": "冷たい水が飲みたいです。", "romaji": "tsumetai mizu ga nomitai desu.", "vi": "Tôi muốn uống nước lạnh.", "audio": ""},
+    {"jp": "お茶を飲みませんか。", "romaji": "ocha o nomimasen ka.", "vi": "Bạn có muốn uống trà không?", "audio": ""},
+    {"jp": "子供は毎朝、牛乳を飲みます。", "romaji": "kodomo wa maiasa, gyuunyuu o nomimasu.", "vi": "Con tôi uống sữa bò mỗi sáng.", "audio": ""},
+    {"jp": "オレンジジュースを一杯ください。", "romaji": "orenji juusu o ippai kudasai.", "vi": "Làm ơn cho tôi một ly nước ép cam.", "audio": ""},
+    {"jp": "何を食べていますか。", "romaji": "nani o tabete imasu ka.", "vi": "Bạn đang ăn gì vậy?", "audio": ""},
+    {"jp": "コーヒーを飲みます。", "romaji": "koohii o nomimasu.", "vi": "Tôi uống cà phê.", "audio": ""},
+    {"jp": "このレストランの料理はとてもおいしいです。", "romaji": "kono resutoran no ryouri wa totemo oishii desu.", "vi": "Món ăn của nhà hàng này rất ngon.", "audio": ""}
+  ]
+}

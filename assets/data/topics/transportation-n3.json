@@ -1,0 +1,40 @@
+{
+  "id": "transportation-n3",
+  "name": "Giao thông & Phương tiện",
+  "level": "N3",
+  "icon": "🚆",
+  "words": [
+    {"surface": "電車", "romaji": "densha", "vi": "Tàu điện", "pos": "noun", "audio": ""},
+    {"surface": "地下鉄", "romaji": "chikatetsu", "vi": "Tàu điện ngầm", "pos": "noun", "audio": ""},
+    {"surface": "バス", "romaji": "basu", "vi": "Xe buýt", "pos": "noun", "audio": ""},
+    {"surface": "自転車", "romaji": "jitensha", "vi": "Xe đạp", "pos": "noun", "audio": ""},
+    {"surface": "運転免許", "romaji": "unten menkyo", "vi": "Bằng lái xe", "pos": "noun", "audio": ""},
+    {"surface": "乗り換え", "romaji": "norikae", "vi": "Chuyển tàu, đổi xe", "pos": "noun/verb", "audio": ""},
+    {"surface": "切符", "romaji": "kippu", "vi": "Vé (tàu, xe...)", "pos": "noun", "audio": ""},
+    {"surface": "定期券", "romaji": "teikiken", "vi": "Vé tháng", "pos": "noun", "audio": ""},
+    {"surface": "渋滞", "romaji": "juutai", "vi": "Kẹt xe, tắc đường", "pos": "noun", "audio": ""},
+    {"surface": "信号", "romaji": "shingou", "vi": "Đèn giao thông", "pos": "noun", "audio": ""},
+    {"surface": "横断歩道", "romaji": "oudan hodou", "vi": "Vạch qua đường", "pos": "noun", "audio": ""},
+    {"surface": "高速道路", "romaji": "kousoku douro", "vi": "Đường cao tốc", "pos": "noun", "audio": ""},
+    {"surface": "駐車場", "romaji": "chuushajou", "vi": "Bãi đỗ xe", "pos": "noun", "audio": ""},
+    {"surface": "遅刻", "romaji": "chikoku", "vi": "Đi trễ", "pos": "noun/verb", "audio": ""},
+    {"surface": "事故", "romaji": "jiko", "vi": "Tai nạn", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "毎日電車で通勤しています。", "romaji": "mainichi densha de tsuukin shiteimasu.", "vi": "Hàng ngày tôi đi làm bằng tàu điện.", "audio": ""},
+    {"jp": "地下鉄は便利です。", "romaji": "chikatetsu wa benri desu.", "vi": "Tàu điện ngầm rất tiện lợi.", "audio": ""},
+    {"jp": "バスで学校へ行きます。", "romaji": "basu de gakkou e ikimasu.", "vi": "Tôi đi học bằng xe buýt.", "audio": ""},
+    {"jp": "自転車で駅まで行きました。", "romaji": "jitensha de eki made ikimashita.", "vi": "Tôi đi xe đạp đến ga.", "audio": ""},
+    {"jp": "運転免許を取りました。", "romaji": "unten menkyo o torimashita.", "vi": "Tôi đã lấy bằng lái xe.", "audio": ""},
+    {"jp": "新宿で電車を乗り換えます。", "romaji": "shinjuku de densha o norikaemasu.", "vi": "Tôi sẽ chuyển tàu ở Shinjuku.", "audio": ""},
+    {"jp": "切符を二枚買いました。", "romaji": "kippu o nimai kaimashita.", "vi": "Tôi đã mua hai vé.", "audio": ""},
+    {"jp": "定期券を使っています。", "romaji": "teikiken o tsukatteimasu.", "vi": "Tôi đang dùng vé tháng.", "audio": ""},
+    {"jp": "道路が渋滞しています。", "romaji": "douro ga juutai shiteimasu.", "vi": "Đường đang bị kẹt xe.", "audio": ""},
+    {"jp": "信号を守ってください。", "romaji": "shingou o mamotte kudasai.", "vi": "Hãy tuân thủ đèn giao thông.", "audio": ""},
+    {"jp": "横断歩道を渡りましょう。", "romaji": "oudan hodou o watarimashou.", "vi": "Hãy băng qua đường ở vạch kẻ.", "audio": ""},
+    {"jp": "高速道路を走りました。", "romaji": "kousoku douro o hashirimashita.", "vi": "Tôi đã lái xe trên đường cao tốc.", "audio": ""},
+    {"jp": "駐車場に車を止めました。", "romaji": "chuushajou ni kuruma o tomemashita.", "vi": "Tôi đã đỗ xe ở bãi đỗ xe.", "audio": ""},
+    {"jp": "渋滞で遅刻しました。", "romaji": "juutai de chikoku shimashita.", "vi": "Tôi bị kẹt xe nên đến trễ.", "audio": ""},
+    {"jp": "事故が起こりました。", "romaji": "jiko ga okorimashita.", "vi": "Đã xảy ra tai nạn.", "audio": ""}
+  ]
+}

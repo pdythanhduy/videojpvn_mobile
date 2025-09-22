@@ -1,0 +1,40 @@
+{
+  "id": "part_time_job-n4",
+  "name": "Công việc làm thêm",
+  "level": "N4",
+  "icon": "🛠️",
+  "words": [
+    {"surface": "アルバイト", "romaji": "arubaito", "vi": "Việc làm thêm", "pos": "noun", "audio": ""},
+    {"surface": "履歴書", "romaji": "rirekisho", "vi": "Sơ yếu lý lịch", "pos": "noun", "audio": ""},
+    {"surface": "面接", "romaji": "mensetsu", "vi": "Phỏng vấn", "pos": "noun", "audio": ""},
+    {"surface": "店長", "romaji": "tenchou", "vi": "Quản lý cửa hàng", "pos": "noun", "audio": ""},
+    {"surface": "給料", "romaji": "kyuuryou", "vi": "Tiền lương", "pos": "noun", "audio": ""},
+    {"surface": "シフト", "romaji": "shifuto", "vi": "Ca làm", "pos": "noun", "audio": ""},
+    {"surface": "残業", "romaji": "zangyou", "vi": "Làm thêm giờ", "pos": "noun", "audio": ""},
+    {"surface": "接客", "romaji": "sekkyaku", "vi": "Phục vụ khách hàng", "pos": "noun/verb", "audio": ""},
+    {"surface": "経験", "romaji": "keiken", "vi": "Kinh nghiệm", "pos": "noun", "audio": ""},
+    {"surface": "募集", "romaji": "boshuu", "vi": "Tuyển dụng", "pos": "noun/verb", "audio": ""},
+    {"surface": "研修", "romaji": "kenshuu", "vi": "Đào tạo, huấn luyện", "pos": "noun", "audio": ""},
+    {"surface": "休憩", "romaji": "kyuukei", "vi": "Giờ nghỉ", "pos": "noun", "audio": ""},
+    {"surface": "制服", "romaji": "seifuku", "vi": "Đồng phục", "pos": "noun", "audio": ""},
+    {"surface": "時間給", "romaji": "jikan kyuu", "vi": "Lương theo giờ", "pos": "noun", "audio": ""},
+    {"surface": "同僚", "romaji": "douryou", "vi": "Đồng nghiệp", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "コンビニでアルバイトをしています。", "romaji": "konbini de arubaito o shiteimasu.", "vi": "Tôi đang làm thêm ở cửa hàng tiện lợi.", "audio": ""},
+    {"jp": "アルバイトのために履歴書を書きました。", "romaji": "arubaito no tame ni rirekisho o kakimashita.", "vi": "Tôi đã viết sơ yếu lý lịch để xin việc làm thêm.", "audio": ""},
+    {"jp": "明日、面接があります。", "romaji": "ashita, mensetsu ga arimasu.", "vi": "Ngày mai tôi có buổi phỏng vấn.", "audio": ""},
+    {"jp": "店長に質問しました。", "romaji": "tenchou ni shitsumon shimashita.", "vi": "Tôi đã hỏi quản lý cửa hàng.", "audio": ""},
+    {"jp": "給料は毎月25日に払われます。", "romaji": "kyuuryou wa maitsuki nijūgo-nichi ni harawaremasu.", "vi": "Tiền lương được trả vào ngày 25 hàng tháng.", "audio": ""},
+    {"jp": "シフトは来週決まります。", "romaji": "shifuto wa raishuu kimarimasu.", "vi": "Ca làm sẽ được sắp xếp vào tuần sau.", "audio": ""},
+    {"jp": "昨日は残業しました。", "romaji": "kinou wa zangyou shimashita.", "vi": "Hôm qua tôi đã làm thêm giờ.", "audio": ""},
+    {"jp": "接客は少し難しいですが、楽しいです。", "romaji": "sekkyaku wa sukoshi muzukashii desu ga, tanoshii desu.", "vi": "Phục vụ khách hàng hơi khó nhưng vui.", "audio": ""},
+    {"jp": "経験がないので緊張しました。", "romaji": "keiken ga nai node kinchou shimashita.", "vi": "Vì không có kinh nghiệm nên tôi đã căng thẳng.", "audio": ""},
+    {"jp": "アルバイトを募集しています。", "romaji": "arubaito o boshuu shiteimasu.", "vi": "Đang tuyển dụng việc làm thêm.", "audio": ""},
+    {"jp": "研修で新しい仕事を学びました。", "romaji": "kenshuu de atarashii shigoto o manabimashita.", "vi": "Tôi đã học công việc mới trong buổi đào tạo.", "audio": ""},
+    {"jp": "昼に30分休憩しました。", "romaji": "hiru ni sanjuppun kyuukei shimashita.", "vi": "Buổi trưa tôi đã nghỉ 30 phút.", "audio": ""},
+    {"jp": "制服を着て働きます。", "romaji": "seifuku o kite hatarakimasu.", "vi": "Tôi mặc đồng phục để làm việc.", "audio": ""},
+    {"jp": "時間給は1200円です。", "romaji": "jikan kyuu wa sen nihyaku en desu.", "vi": "Lương theo giờ là 1200 yên.", "audio": ""},
+    {"jp": "同僚と仲良く働いています。", "romaji": "douryou to nakayoku hataraiteimasu.", "vi": "Tôi làm việc hòa thuận với đồng nghiệp.", "audio": ""}
+  ]
+}

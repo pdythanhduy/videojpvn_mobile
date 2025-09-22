@@ -1,0 +1,40 @@
+{
+  "id": "housing_life-n3",
+  "name": "Nhà ở & Đời sống",
+  "level": "N3",
+  "icon": "🏠",
+  "words": [
+    {"surface": "家賃", "romaji": "yachin", "vi": "Tiền thuê nhà", "pos": "noun", "audio": ""},
+    {"surface": "光熱費", "romaji": "kounetsuhi", "vi": "Chi phí điện nước", "pos": "noun", "audio": ""},
+    {"surface": "家具", "romaji": "kagu", "vi": "Đồ nội thất", "pos": "noun", "audio": ""},
+    {"surface": "家事", "romaji": "kaji", "vi": "Việc nhà", "pos": "noun", "audio": ""},
+    {"surface": "掃除", "romaji": "souji", "vi": "Dọn dẹp", "pos": "noun/verb", "audio": ""},
+    {"surface": "洗濯", "romaji": "sentaku", "vi": "Giặt giũ", "pos": "noun/verb", "audio": ""},
+    {"surface": "炊事", "romaji": "suiji", "vi": "Nấu ăn (việc bếp núc)", "pos": "noun/verb", "audio": ""},
+    {"surface": "修理", "romaji": "shuuri", "vi": "Sửa chữa", "pos": "noun/verb", "audio": ""},
+    {"surface": "引っ越し", "romaji": "hikkoshi", "vi": "Chuyển nhà", "pos": "noun/verb", "audio": ""},
+    {"surface": "隣", "romaji": "tonari", "vi": "Hàng xóm", "pos": "noun", "audio": ""},
+    {"surface": "騒音", "romaji": "souon", "vi": "Tiếng ồn", "pos": "noun", "audio": ""},
+    {"surface": "住宅", "romaji": "juutaku", "vi": "Nhà ở (khu dân cư)", "pos": "noun", "audio": ""},
+    {"surface": "玄関", "romaji": "genkan", "vi": "Cửa ra vào", "pos": "noun", "audio": ""},
+    {"surface": "庭", "romaji": "niwa", "vi": "Vườn", "pos": "noun", "audio": ""},
+    {"surface": "鍵", "romaji": "kagi", "vi": "Chìa khóa", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "家賃は毎月10日に払います。", "romaji": "yachin wa maitsuki tooka ni haraimasu.", "vi": "Tiền thuê nhà được trả vào ngày 10 hàng tháng.", "audio": ""},
+    {"jp": "光熱費が高くなりました。", "romaji": "kounetsuhi ga takaku narimashita.", "vi": "Chi phí điện nước đã tăng.", "audio": ""},
+    {"jp": "新しい家具を買いました。", "romaji": "atarashii kagu o kaimashita.", "vi": "Tôi đã mua đồ nội thất mới.", "audio": ""},
+    {"jp": "毎日家事をしています。", "romaji": "mainichi kaji o shiteimasu.", "vi": "Tôi làm việc nhà mỗi ngày.", "audio": ""},
+    {"jp": "部屋を掃除しました。", "romaji": "heya o souji shimashita.", "vi": "Tôi đã dọn dẹp phòng.", "audio": ""},
+    {"jp": "昨日洗濯をしました。", "romaji": "kinou sentaku o shimashita.", "vi": "Hôm qua tôi đã giặt đồ.", "audio": ""},
+    {"jp": "母は毎日炊事をしています。", "romaji": "haha wa mainichi suiji o shiteimasu.", "vi": "Mẹ tôi nấu ăn mỗi ngày.", "audio": ""},
+    {"jp": "テレビを修理しました。", "romaji": "terebi o shuuri shimashita.", "vi": "Tôi đã sửa tivi.", "audio": ""},
+    {"jp": "来月引っ越しする予定です。", "romaji": "raigetsu hikkoshi suru yotei desu.", "vi": "Tháng sau tôi dự định chuyển nhà.", "audio": ""},
+    {"jp": "隣の人はとても親切です。", "romaji": "tonari no hito wa totemo shinsetsu desu.", "vi": "Người hàng xóm rất tốt bụng.", "audio": ""},
+    {"jp": "騒音で眠れませんでした。", "romaji": "souon de nemuremasen deshita.", "vi": "Tôi đã không ngủ được vì tiếng ồn.", "audio": ""},
+    {"jp": "新しい住宅が建てられました。", "romaji": "atarashii juutaku ga tateraremashita.", "vi": "Một khu dân cư mới đã được xây dựng.", "audio": ""},
+    {"jp": "玄関で靴を脱ぎます。", "romaji": "genkan de kutsu o nugimasu.", "vi": "Tháo giày ở cửa ra vào.", "audio": ""},
+    {"jp": "庭に花を植えました。", "romaji": "niwa ni hana o uemashita.", "vi": "Tôi đã trồng hoa trong vườn.", "audio": ""},
+    {"jp": "鍵をなくしてしまいました。", "romaji": "kagi o nakushite shimaimashita.", "vi": "Tôi đã làm mất chìa khóa.", "audio": ""}
+  ]
+}

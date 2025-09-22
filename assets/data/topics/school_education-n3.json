@@ -1,0 +1,40 @@
+{
+  "id": "school_education-n3",
+  "name": "Trường học & Giáo dục",
+  "level": "N3",
+  "icon": "🏫",
+  "words": [
+    {"surface": "学校", "romaji": "gakkou", "vi": "Trường học", "pos": "noun", "audio": ""},
+    {"surface": "授業", "romaji": "jugyou", "vi": "Tiết học, buổi học", "pos": "noun", "audio": ""},
+    {"surface": "宿題", "romaji": "shukudai", "vi": "Bài tập về nhà", "pos": "noun", "audio": ""},
+    {"surface": "試験", "romaji": "shiken", "vi": "Kỳ thi", "pos": "noun", "audio": ""},
+    {"surface": "成績", "romaji": "seiseki", "vi": "Thành tích, điểm số", "pos": "noun", "audio": ""},
+    {"surface": "先生", "romaji": "sensei", "vi": "Giáo viên", "pos": "noun", "audio": ""},
+    {"surface": "学生", "romaji": "gakusei", "vi": "Học sinh, sinh viên", "pos": "noun", "audio": ""},
+    {"surface": "教科書", "romaji": "kyoukasho", "vi": "Sách giáo khoa", "pos": "noun", "audio": ""},
+    {"surface": "研究", "romaji": "kenkyuu", "vi": "Nghiên cứu", "pos": "noun/verb", "audio": ""},
+    {"surface": "発表", "romaji": "happyou", "vi": "Thuyết trình, phát biểu", "pos": "noun/verb", "audio": ""},
+    {"surface": "講義", "romaji": "kougi", "vi": "Giảng bài (ở đại học)", "pos": "noun", "audio": ""},
+    {"surface": "課題", "romaji": "kadai", "vi": "Bài tập, đề tài", "pos": "noun", "audio": ""},
+    {"surface": "留学", "romaji": "ryuugaku", "vi": "Du học", "pos": "noun/verb", "audio": ""},
+    {"surface": "卒業", "romaji": "sotsugyou", "vi": "Tốt nghiệp", "pos": "noun/verb", "audio": ""},
+    {"surface": "入学", "romaji": "nyuugaku", "vi": "Nhập học", "pos": "noun/verb", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "この学校は有名です。", "romaji": "kono gakkou wa yuumei desu.", "vi": "Ngôi trường này nổi tiếng.", "audio": ""},
+    {"jp": "今日の授業は数学です。", "romaji": "kyou no jugyou wa suugaku desu.", "vi": "Tiết học hôm nay là môn Toán.", "audio": ""},
+    {"jp": "宿題を忘れました。", "romaji": "shukudai o wasuremashita.", "vi": "Tôi quên làm bài tập về nhà.", "audio": ""},
+    {"jp": "来週、試験があります。", "romaji": "raishuu, shiken ga arimasu.", "vi": "Tuần sau có kỳ thi.", "audio": ""},
+    {"jp": "成績が上がりました。", "romaji": "seiseki ga agarimashita.", "vi": "Điểm số đã được cải thiện.", "audio": ""},
+    {"jp": "先生に質問しました。", "romaji": "sensei ni shitsumon shimashita.", "vi": "Tôi đã đặt câu hỏi cho thầy giáo.", "audio": ""},
+    {"jp": "学生がたくさんいます。", "romaji": "gakusei ga takusan imasu.", "vi": "Có rất nhiều học sinh.", "audio": ""},
+    {"jp": "教科書を開いてください。", "romaji": "kyoukasho o hiraite kudasai.", "vi": "Hãy mở sách giáo khoa ra.", "audio": ""},
+    {"jp": "日本文化について研究しています。", "romaji": "nihon bunka ni tsuite kenkyuu shiteimasu.", "vi": "Tôi đang nghiên cứu về văn hóa Nhật Bản.", "audio": ""},
+    {"jp": "明日、発表をします。", "romaji": "ashita, happyou o shimasu.", "vi": "Ngày mai tôi sẽ thuyết trình.", "audio": ""},
+    {"jp": "歴史の講義を受けました。", "romaji": "rekishi no kougi o ukemashita.", "vi": "Tôi đã dự giờ giảng về lịch sử.", "audio": ""},
+    {"jp": "課題を提出しました。", "romaji": "kadai o teishutsu shimashita.", "vi": "Tôi đã nộp bài tập.", "audio": ""},
+    {"jp": "アメリカへ留学したいです。", "romaji": "amerika e ryuugaku shitai desu.", "vi": "Tôi muốn đi du học ở Mỹ.", "audio": ""},
+    {"jp": "来年、大学を卒業します。", "romaji": "rainen, daigaku o sotsugyou shimasu.", "vi": "Năm sau tôi sẽ tốt nghiệp đại học.", "audio": ""},
+    {"jp": "四月に入学しました。", "romaji": "shigatsu ni nyuugaku shimashita.", "vi": "Tôi đã nhập học vào tháng 4.", "audio": ""}
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "conditionals-n4",
+  "name": "Câu điều kiện",
+  "level": "N4",
+  "icon": "🔀",
+  "words": [
+    {
+      "surface": "〜と",
+      "romaji": "~ to",
+      "vi": "Hễ... thì... (kết quả tất yếu, tự nhiên)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜ば",
+      "romaji": "~ ba",
+      "vi": "Nếu... thì... (điều kiện chung)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜たら",
+      "romaji": "~ tara",
+      "vi": "Nếu... thì..., Sau khi... thì...",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "〜なら",
+      "romaji": "~ nara",
+      "vi": "Nếu là... (đưa ra lời khuyên/thông tin dựa trên ngữ cảnh)",
+      "pos": "grammar pattern",
+      "audio": ""
+    },
+    {
+      "surface": "もし",
+      "romaji": "moshi",
+      "vi": "Nếu (nhấn mạnh tính giả định)",
+      "pos": "adverb",
+      "audio": ""
+    }
+  ],
+  "sentences": [
+    {
+      "jp": "このボタンを押すと、電気がつきます。",
+      "romaji": "kono botan o osu to, denki ga tsukimasu.",
+      "vi": "Hễ ấn cái nút này thì điện sẽ bật.",
+      "audio": ""
+    },
+    {
+      "jp": "春になると、桜が咲きます。",
+      "romaji": "haru ni naru to, sakura ga sakimasu.",
+      "vi": "Hễ đến mùa xuân là hoa anh đào lại nở.",
+      "audio": ""
+    },
+    {
+      "jp": "時間があれば、映画を見に行きます。",
+      "romaji": "jikan ga areba, eiga o mi ni ikimasu.",
+      "vi": "Nếu có thời gian, tôi sẽ đi xem phim.",
+      "audio": ""
+    },
+    {
+      "jp": "安ければ、そのパソコンを買います。",
+      "romaji": "yasukereba, sono pasokon o kaimasu.",
+      "vi": "Nếu rẻ thì tôi sẽ mua cái máy tính đó.",
+      "audio": ""
+    },
+    {
+      "jp": "雨が降ったら、出かけません。",
+      "romaji": "ame ga futtara, dekakemasen.",
+      "vi": "Nếu trời mưa thì tôi sẽ không ra ngoài.",
+      "audio": ""
+    },
+    {
+      "jp": "日本へ行ったら、寿司を食べたいです。",
+      "romaji": "nihon e ittara, sushi o tabetai desu.",
+      "vi": "Nếu đến Nhật, tôi muốn ăn sushi.",
+      "audio": ""
+    },
+    {
+      "jp": "東京へ行くなら、新幹線が便利ですよ。",
+      "romaji": "toukyou e iku nara, shinkansen ga benri desu yo.",
+      "vi": "Nếu là đi Tokyo thì đi tàu Shinkansen là tiện lợi đấy.",
+      "audio": ""
+    },
+    {
+      "jp": "もし１億円あったら、世界旅行をします。",
+      "romaji": "moshi ichi oku en attara, sekai ryokou o shimasu.",
+      "vi": "Nếu (giả sử) có 100 triệu yên, tôi sẽ đi du lịch vòng quanh thế giới.",
+      "audio": ""
+    }
+  ]
+}

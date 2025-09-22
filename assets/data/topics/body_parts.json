@@ -1,0 +1,36 @@
+{
+  "id": "body_parts",
+  "name": "Các bộ phận cơ thể",
+  "level": "N5",
+  "icon": "💪",
+  "words": [
+    {"surface": "体", "romaji": "karada", "vi": "Cơ thể", "pos": "noun", "audio": ""},
+    {"surface": "頭", "romaji": "atama", "vi": "Đầu", "pos": "noun", "audio": ""},
+    {"surface": "髪", "romaji": "kami", "vi": "Tóc", "pos": "noun", "audio": ""},
+    {"surface": "顔", "romaji": "kao", "vi": "Mặt", "pos": "noun", "audio": ""},
+    {"surface": "目", "romaji": "me", "vi": "Mắt", "pos": "noun", "audio": ""},
+    {"surface": "耳", "romaji": "mimi", "vi": "Tai", "pos": "noun", "audio": ""},
+    {"surface": "鼻", "romaji": "hana", "vi": "Mũi", "pos": "noun", "audio": ""},
+    {"surface": "口", "romaji": "kuchi", "vi": "Miệng", "pos": "noun", "audio": ""},
+    {"surface": "歯", "romaji": "ha", "vi": "Răng", "pos": "noun", "audio": ""},
+    {"surface": "首", "romaji": "kubi", "vi": "Cổ", "pos": "noun", "audio": ""},
+    {"surface": "手", "romaji": "te", "vi": "Tay", "pos": "noun", "audio": ""},
+    {"surface": "足", "romaji": "ashi", "vi": "Chân", "pos": "noun", "audio": ""},
+    {"surface": "お腹", "romaji": "onaka", "vi": "Bụng", "pos": "noun", "audio": ""}
+  ],
+  "sentences": [
+    {"jp": "体に気をつけてください。", "romaji": "karada ni ki o tsukete kudasai.", "vi": "Xin hãy giữ gìn sức khỏe.", "audio": ""},
+    {"jp": "頭が痛いです。", "romaji": "atama ga itai desu.", "vi": "Tôi bị đau đầu.", "audio": ""},
+    {"jp": "彼女は髪が長いです。", "romaji": "kanojo wa kami ga nagai desu.", "vi": "Cô ấy có mái tóc dài.", "audio": ""},
+    {"jp": "顔を洗います。", "romaji": "kao o araimasu.", "vi": "Tôi rửa mặt.", "audio": ""},
+    {"jp": "猫は目がきれいです。", "romaji": "neko wa me ga kirei desu.", "vi": "Mắt của con mèo rất đẹp.", "audio": ""},
+    {"jp": "犬は耳が大きいです。", "romaji": "inu wa mimi ga ookii desu.", "vi": "Con chó có đôi tai to.", "audio": ""},
+    {"jp": "象は鼻が長いです。", "romaji": "zou wa hana ga nagai desu.", "vi": "Con voi có cái vòi dài.", "audio": ""},
+    {"jp": "口を開けてください。", "romaji": "kuchi o akete kudasai.", "vi": "Xin hãy mở miệng ra.", "audio": ""},
+    {"jp": "毎日、歯を磨きます。", "romaji": "mainichi, ha o migakimasu.", "vi": "Tôi đánh răng mỗi ngày.", "audio": ""},
+    {"jp": "首が痛いです。", "romaji": "kubi ga itai desu.", "vi": "Tôi bị đau cổ.", "audio": ""},
+    {"jp": "手を洗ってください。", "romaji": "te o aratte kudasai.", "vi": "Xin hãy rửa tay.", "audio": ""},
+    {"jp": "彼は足が速いです。", "romaji": "kare wa ashi ga hayai desu.", "vi": "Anh ấy chạy rất nhanh.", "audio": ""},
+    {"jp": "お腹が空きました。", "romaji": "onaka ga sukimashita.", "vi": "Tôi đói bụng rồi.", "audio": ""}
+  ]
+}
