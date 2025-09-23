@@ -221,6 +221,216 @@
       "name": "Ước mơ & Tương lai",
       "level": "N3",
       "icon": "🌟"
-    }
+    },
+    {
+      "id": "politics_law-n2",
+      "name": "Chính trị & Luật pháp",
+      "level": "N2",
+      "icon": "⚖️"
+    },
+    {
+      "id": "economy_business-n2",
+      "name": "Kinh tế & Kinh doanh",
+      "level": "N2",
+      "icon": "💹"
+    },
+    {
+      "id": "labor_working_conditions-n2",
+      "name": "Lao động & Điều kiện làm việc",
+      "level": "N2",
+      "icon": "💼"
+    },
+    {
+      "id": "international_relations-n2",
+      "name": "Quan hệ Quốc tế",
+      "level": "N2",
+      "icon": "🌏"
+    },
+    {
+      "id": "society_demographics-n2",
+      "name": "Xã hội & Dân số",
+      "level": "N2",
+      "icon": "👥"
+    },
+    {
+      "id": "science_technology-n2",
+      "name": "Khoa học & Công nghệ",
+      "level": "N2",
+      "icon": "🔬"
+    },
+    {
+      "id": "environment_energy-n2",
+      "name": "Môi trường & Năng lượng",
+      "level": "N2",
+      "icon": "🌱"
+    },
+    {
+      "id": "media_communication-n2",
+      "name": "Truyền thông & Thông tin",
+      "level": "N2",
+      "icon": "📺"
+    },
+    {
+      "id": "education_research-n2",
+      "name": "Giáo dục & Nghiên cứu",
+      "level": "N2",
+      "icon": "🎓"
+    },
+    {
+      "id": "philosophy_thought-n2",
+      "name": "Triết học & Tư tưởng",
+      "level": "N2",
+      "icon": "💡"
+    },
+    {
+      "id": "culture_literature-n2",
+      "name": "Văn hóa & Văn học",
+      "level": "N2",
+      "icon": "📚"
+    },
+    {
+      "id": "health_medicine-n2",
+      "name": "Sức khỏe & Y tế",
+      "level": "N2",
+      "icon": "🏥"
+    },
+    {
+      "id": "disasters_safety-n2",
+      "name": "Thiên tai & An toàn",
+      "level": "N2",
+      "icon": "🌊"
+    },
+    {
+      "id": "human_rights_equality-n2",
+      "name": "Nhân quyền & Bình đẳng",
+      "level": "N2",
+      "icon": "✊"
+    },
+    {
+      "id": "globalization_modern_society-n2",
+      "name": "Toàn cầu hóa & Xã hội hiện đại",
+      "level": "N2",
+      "icon": "🌐"
+    },
+    {
+      "id": "globalization_international_politics-n1",
+      "name": "Toàn cầu hóa & Chính trị Quốc tế",
+      "level": "N1",
+      "icon": "🌍"
+    },
+    {
+      "id": "advanced_economics_finance-n1",
+      "name": "Kinh tế & Tài chính Cao cấp",
+      "level": "N1",
+      "icon": "💹"
+    },
+    {
+      "id": "science_innovation-n1",
+      "name": "Khoa học & Đổi mới",
+      "level": "N1",
+      "icon": "🔬"
+    },
+    {
+      "id": "ai_digital_transformation-n1",
+      "name": "AI & Chuyển đổi Số",
+      "level": "N1",
+      "icon": "🤖"
+    },
+    {
+      "id": "climate_sustainability-n1",
+      "name": "Biến đổi Khí hậu & Phát triển Bền vững",
+      "level": "N1",
+      "icon": "🌱"
+    },
+    {
+      "id": "energy_policy_resources-n1",
+      "name": "Chính sách Năng lượng & Tài nguyên",
+      "level": "N1",
+      "icon": "⚡"
+    },
+    {
+      "id": "demographics_social_change-n1",
+      "name": "Dân số & Biến đổi Xã hội",
+      "level": "N1",
+      "icon": "👥"
+    },
+    {
+      "id": "law_justice_human_rights-n1",
+      "name": "Luật pháp, Tư pháp & Nhân quyền",
+      "level": "N1",
+      "icon": "⚖️"
+    },
+    {
+      "id": "ethics_philosophy-n1",
+      "name": "Đạo đức & Triết học",
+      "level": "N1",
+      "icon": "💭"
+    },
+    {
+      "id": "culture_civilization-n1",
+      "name": "Văn hóa & Văn minh",
+      "level": "N1",
+      "icon": "🏛️"
+    },
+    {
+      "id": "literature_arts_criticism-n1",
+      "name": "Văn học & Phê bình Nghệ thuật",
+      "level": "N1",
+      "icon": "📚🎨"
+    },
+    {
+      "id": "education_academic_research-n1",
+      "name": "Giáo dục & Nghiên cứu Học thuật",
+      "level": "N1",
+      "icon": "🎓"
+    },
+    {
+      "id": "healthcare_bioethics-n1",
+      "name": "Y tế & Đạo đức Sinh học",
+      "level": "N1",
+      "icon": "🩺"
+    },
+    {
+      "id": "media_public_opinion-n1",
+      "name": "Truyền thông & Dư luận",
+      "level": "N1",
+      "icon": "📺"
+    },
+    {
+      "id": "technology_cybersecurity-n1",
+      "name": "Công nghệ & An ninh mạng",
+      "level": "N1",
+      "icon": "💻"
+    },
+    {
+      "id": "migration_multiculturalism-n1",
+      "name": "Di cư & Đa văn hóa",
+      "level": "N1",
+      "icon": "✈️"
+    },
+    {
+      "id": "peace_security-n1",
+      "name": "Hòa bình & An ninh",
+      "level": "N1",
+      "icon": "🕊️"
+    },
+    {
+      "id": "urbanization_global_cities-n1",
+      "name": "Đô thị hóa & Thành phố Toàn cầu",
+      "level": "N1",
+      "icon": "🏙️"
+    },
+    {
+      "id": "history_modern_society-n1",
+      "name": "Lịch sử & Xã hội Hiện đại",
+      "level": "N1",
+      "icon": "📖"
+    },
+    {
+      "id": "future_society_human_evolution-n1",
+      "name": "Xã hội Tương lai & Tiến hóa Con người",
+      "level": "N1",
+      "icon": "🚀"
+    }   
   ]
 }

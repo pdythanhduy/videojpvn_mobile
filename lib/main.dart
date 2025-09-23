@@ -4,8 +4,12 @@ import 'package:provider/provider.dart';
 import 'state/app_settings.dart';
 import 'models/subtitle.dart';
 import 'pages/learn_by_topic_page.dart';
+import 'pages/topic_grid_page.dart';
 import 'pages/flashcards_topics.dart';
 import 'pages/listening_topics.dart';
+import 'pages/favorites_page.dart';
+import 'screens/flashcard_grid_screen.dart';
+import 'screens/listening_list_screen.dart';
 
 void main() {
   runApp(const AppRoot());
@@ -21,8 +25,10 @@ class AppRoot extends StatelessWidget {
       child: MaterialApp(
         title: 'JP–VI–EN Learning',
         theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
           useMaterial3: true,
+          primarySwatch: Colors.indigo,
+          fontFamily: 'Noto Sans JP',
         ),
         home: const RootTabs(),
       ),
@@ -42,12 +48,13 @@ class _RootTabsState extends State<RootTabs> {
 
   @override
   Widget build(BuildContext context) {
-    final pages = <Widget>[
-      const LearnByTopicPage(),
-      const FlashcardTopicsPage(),
-      const ListeningTopicsPage(),
-      const SettingsPage(),
-    ];
+        final pages = <Widget>[
+          const TopicGridPage(),
+          const FlashcardGridScreen(),
+          const ListeningListScreen(),
+          const FavoritesPage(),
+          const SettingsPage(),
+        ];
 
     return Scaffold(
       body: pages[current],
@@ -58,6 +65,7 @@ class _RootTabsState extends State<RootTabs> {
           NavigationDestination(icon: Icon(Icons.school_outlined), selectedIcon: Icon(Icons.school), label: 'Học'),
           NavigationDestination(icon: Icon(Icons.view_carousel_outlined), selectedIcon: Icon(Icons.view_carousel), label: 'Flashcards'),
           NavigationDestination(icon: Icon(Icons.headset_outlined), selectedIcon: Icon(Icons.headset), label: 'Luyện nghe'),
+          NavigationDestination(icon: Icon(Icons.favorite_outlined), selectedIcon: Icon(Icons.favorite), label: 'Yêu thích'),
           NavigationDestination(icon: Icon(Icons.settings_outlined), selectedIcon: Icon(Icons.settings), label: 'Cài đặt'),
         ],
       ),
