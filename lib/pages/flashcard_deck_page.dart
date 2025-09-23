@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
 import '../models/topic_models.dart';
 import '../state/app_settings.dart';
+import '../services/config.dart';
+import '../services/tts_player.dart';
 
 class FlashcardDeckPage extends StatefulWidget {
   final Topic topic;
@@ -27,6 +29,7 @@ class _FlashcardDeckPageState extends State<FlashcardDeckPage>
   bool _isFlipped = false;
   final Set<int> _completedWords = {};
   final AudioPlayer _player = AudioPlayer();
+  TtsPlayer? _tts;
 
   @override
   void initState() {
@@ -99,29 +102,51 @@ class _FlashcardDeckPageState extends State<FlashcardDeckPage>
       );
       
       if (kIsWeb) {
-        // Use TTS for web
-        final ttsUrl = 'http://localhost:3002/tts?text=' + 
-            Uri.encodeComponent(word.surface) + 
-            '&voiceName=' + Uri.encodeComponent(settings.voiceName);
-        
-        await _player.stop();
-        await _player.setPlaybackRate(settings.speed);
-        await _player.play(UrlSource(ttsUrl));
+        // Prefer proxy on web
+        if (kProxyTtsUrl.isNotEmpty) {
+          final url = Uri.parse(kProxyTtsUrl).replace(queryParameters: {
+            'text': word.surface,
+            'voiceName': settings.voiceName,
+            'rate': settings.speed.toString(),
+          }).toString();
+          await _player.stop();
+          await _player.setPlaybackRate(settings.speed);
+          await _player.play(UrlSource(url));
+        } else if (kAzureTtsKey.isNotEmpty) {
+          _tts ??= TtsPlayer(
+            player: _player,
+            endpoint: kAzureTtsEndpoint,
+            subscriptionKey: kAzureTtsKey,
+            region: kAzureTtsRegion,
+          );
+          await _tts!.speak(text: word.surface, voiceName: settings.voiceName, rate: settings.speed);
+        }
       } else {
         // Use local audio file for mobile
-        if (word.audio.isNotEmpty) {
+        if (kProxyTtsUrl.isEmpty && word.audio.isNotEmpty) {
           await _player.stop();
           await _player.setPlaybackRate(settings.speed);
           await _player.play(UrlSource(word.audio));
         } else {
-          // Fallback to TTS if no audio file
-          final ttsUrl = 'http://localhost:3002/tts?text=' + 
-              Uri.encodeComponent(word.surface) + 
-              '&voiceName=' + Uri.encodeComponent(settings.voiceName);
-          
-          await _player.stop();
-          await _player.setPlaybackRate(settings.speed);
-          await _player.play(UrlSource(ttsUrl));
+          // Prefer proxy if provided; else fallback Azure
+          if (kProxyTtsUrl.isNotEmpty) {
+            final url = Uri.parse(kProxyTtsUrl).replace(queryParameters: {
+              'text': word.surface,
+              'voiceName': settings.voiceName,
+              'rate': settings.speed.toString(),
+            }).toString();
+            await _player.stop();
+            await _player.setPlaybackRate(settings.speed);
+            await _player.play(UrlSource(url));
+          } else if (kAzureTtsKey.isNotEmpty) {
+            _tts ??= TtsPlayer(
+              player: _player,
+              endpoint: kAzureTtsEndpoint,
+              subscriptionKey: kAzureTtsKey,
+              region: kAzureTtsRegion,
+            );
+            await _tts!.speak(text: word.surface, voiceName: settings.voiceName, rate: settings.speed);
+          }
         }
       }
     } catch (e) {
@@ -170,16 +195,20 @@ class _FlashcardDeckPageState extends State<FlashcardDeckPage>
         actions: [
           Container(
             margin: const EdgeInsets.only(right: 16),
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+            constraints: const BoxConstraints(minWidth: 56, maxWidth: 72),
             decoration: BoxDecoration(
               color: Colors.white.withOpacity(0.2),
               borderRadius: BorderRadius.circular(12),
             ),
-            child: Text(
-              '${_completedWords.length}/${widget.topic.words.length}',
-              style: const TextStyle(
-                color: Colors.white,
-                fontWeight: FontWeight.bold,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                '${_completedWords.length}/${widget.topic.words.length}',
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
             ),
           ),
@@ -238,8 +267,10 @@ class _FlashcardDeckPageState extends State<FlashcardDeckPage>
             child: Column(
               children: [
                 // Action Buttons
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                Wrap(
+                  spacing: 12,
+                  runSpacing: 12,
+                  alignment: WrapAlignment.center,
                   children: [
                     OutlinedButton.icon(
                       onPressed: _prev,

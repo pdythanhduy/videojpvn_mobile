@@ -3,9 +3,12 @@ pluginManagement {
         run {
             val properties = java.util.Properties()
             file("local.properties").inputStream().use { properties.load(it) }
-            val flutterSdkPath = properties.getProperty("flutter.sdk")
-            require(flutterSdkPath != null) { "flutter.sdk not set in local.properties" }
-            flutterSdkPath
+            // Prefer environment variable if provided, else fall back to local.properties
+            val envFlutter = System.getenv("FLUTTER_ROOT")
+            val pathRaw = if (!envFlutter.isNullOrBlank()) envFlutter else properties.getProperty("flutter.sdk")
+            require(pathRaw != null) { "flutter.sdk not set in local.properties and FLUTTER_ROOT not provided" }
+            // Normalize Windows backslashes for Gradle includeBuild
+            pathRaw.replace("\\", "/")
         }
 
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
