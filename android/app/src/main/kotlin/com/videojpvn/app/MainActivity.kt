@@ -1,5 +1,7 @@
-package com.example.videojpvn_mobile
+package com.videojpvn.app
 
 import io.flutter.embedding.android.FlutterActivity
 
 class MainActivity : FlutterActivity()
+
+
