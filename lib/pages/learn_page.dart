@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../state/app_settings.dart';
+import '../services/config.dart';
+import '../services/tts_player.dart';
 
 class PhraseItem {
   final String id;
@@ -41,6 +43,7 @@ class LearnPhrasesPage extends StatefulWidget {
 
 class _LearnPhrasesPageState extends State<LearnPhrasesPage> {
   final AudioPlayer _player = AudioPlayer();
+  TtsPlayer? _tts;
   List<PhraseItem> items = [];
   int index = 0;
 
@@ -62,13 +65,35 @@ class _LearnPhrasesPageState extends State<LearnPhrasesPage> {
   Future<void> _play() async {
     if (items.isEmpty) return;
     final settings = context.read<AppSettings>();
-    // On web, prefer generated TTS stream from backend for compatible MIME
-    final src = kIsWeb
-        ? UrlSource('http://localhost:3002/tts?text=' + Uri.encodeComponent(items[index].jp) + '&voiceName=' + Uri.encodeComponent(settings.voiceName))
-        : UrlSource(items[index].audio);
-    await _player.stop();
-    await _player.setPlaybackRate(settings.speed);
-    await _player.play(src);
+    if (kProxyTtsUrl.isEmpty && !kIsWeb && items[index].audio.isNotEmpty) {
+      // Prefer direct audio URL when available on mobile
+      final src = UrlSource(items[index].audio);
+      await _player.stop();
+      await _player.setPlaybackRate(settings.speed);
+      await _player.play(src);
+      return;
+    }
+    // Prefer proxy if provided
+    if (kProxyTtsUrl.isNotEmpty) {
+      final url = Uri.parse(kProxyTtsUrl).replace(queryParameters: {
+        'text': items[index].jp,
+        'voiceName': settings.voiceName,
+        'rate': settings.speed.toString(),
+      }).toString();
+      await _player.stop();
+      await _player.setPlaybackRate(settings.speed);
+      await _player.play(UrlSource(url));
+      return;
+    }
+    // Fallback to Azure TTS bytes
+    if (kAzureTtsKey.isEmpty) return;
+    _tts ??= TtsPlayer(
+      player: _player,
+      endpoint: kAzureTtsEndpoint,
+      subscriptionKey: kAzureTtsKey,
+      region: kAzureTtsRegion,
+    );
+    await _tts!.speak(text: items[index].jp, voiceName: settings.voiceName, rate: settings.speed);
   }
 
   void _next() {
@@ -95,27 +120,62 @@ class _LearnPhrasesPageState extends State<LearnPhrasesPage> {
     return Scaffold(
       appBar: AppBar(title: const Text('Học câu JP–VI')),
       body: has
-          ? Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(item!.jp, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 8),
-                  if (settings.showRomaji) Text(item.romaji, style: const TextStyle(fontSize: 16, color: Colors.blueGrey)),
-                  const SizedBox(height: 8),
-                  Text(item.vi, style: const TextStyle(fontSize: 18)),
-                  const Spacer(),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      ElevatedButton.icon(onPressed: _prev, icon: const Icon(Icons.navigate_before), label: const Text('Trước đó')),
-                      ElevatedButton.icon(onPressed: _play, icon: const Icon(Icons.volume_up), label: const Text('Phát')),
-                      ElevatedButton.icon(onPressed: _next, icon: const Icon(Icons.navigate_next), label: const Text('Tiếp theo')),
-                    ],
+          ? LayoutBuilder(
+              builder: (context, constraints) {
+                return SingleChildScrollView(
+                  padding: const EdgeInsets.all(16),
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(minHeight: constraints.maxHeight - 32),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        // Câu JP có thể dài: cho phép xuống dòng
+                        Text(
+                          item!.jp,
+                          style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                          softWrap: true,
+                        ),
+                        const SizedBox(height: 8),
+                        if (settings.showRomaji)
+                          Text(
+                            item.romaji,
+                            style: const TextStyle(fontSize: 16, color: Colors.blueGrey),
+                            softWrap: true,
+                          ),
+                        const SizedBox(height: 8),
+                        Text(
+                          item.vi,
+                          style: const TextStyle(fontSize: 18),
+                          softWrap: true,
+                        ),
+                        const SizedBox(height: 24),
+                        // Nút điều khiển: dùng Wrap để không tràn trên màn nhỏ
+                        Wrap(
+                          spacing: 12,
+                          runSpacing: 12,
+                          children: [
+                            ElevatedButton.icon(
+                              onPressed: _prev,
+                              icon: const Icon(Icons.navigate_before),
+                              label: const Text('Trước đó'),
+                            ),
+                            ElevatedButton.icon(
+                              onPressed: _play,
+                              icon: const Icon(Icons.volume_up),
+                              label: const Text('Phát'),
+                            ),
+                            ElevatedButton.icon(
+                              onPressed: _next,
+                              icon: const Icon(Icons.navigate_next),
+                              label: const Text('Tiếp theo'),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
                   ),
-                ],
-              ),
+                );
+              },
             )
           : const Center(child: CircularProgressIndicator()),
     );
