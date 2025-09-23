@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": { "node": ">=20.17.1 <21" },
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
